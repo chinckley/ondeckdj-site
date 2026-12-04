@@ -54,6 +54,10 @@
         .sample audio { display: block; width: 100%; height: 40px; }
         footer { border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 24px; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.875rem; }
         @media (max-width: 600px) { h1 { font-size: 1.75rem; } h2 { font-size: 1.375rem; } article { padding: 24px 20px 60px; } .samples { grid-template-columns: 1fr; } }
+            /* Visual polish (2026-12) */
+        h2, h3 { line-height: 1.3; }
+        .topnav-link, .topnav-cta { white-space: nowrap; }
+        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
     </style>
 </head>
 <body>

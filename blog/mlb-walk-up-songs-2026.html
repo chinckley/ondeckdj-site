@@ -52,53 +52,27 @@
     }
     </script>
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0a1628; color: #f5f5f7; line-height: 1.7; }
-        a { color: #6ab8ff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .topnav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: rgba(10,22,40,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 10; }
-        .topnav-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #fff; font-size: 1.1rem; }
-        .topnav-icon { width: 28px; height: 28px; border-radius: 6px; }
-        .topnav a { color: #fff; }
-        .topnav-right { display: flex; align-items: center; gap: 18px; }
-        .topnav-link { color: rgba(255,255,255,0.7) !important; font-size: 0.875rem; font-weight: 500; }
-        .topnav-link:hover { color: #fff !important; text-decoration: none !important; }
-        .topnav-cta { background: #0071e3; color: #fff !important; padding: 8px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; }
-        .topnav-cta:hover { background: #0077ed; text-decoration: none !important; }
-        article { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
-        .article-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
-        .article-meta { font-size: 0.875rem; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
-        h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 16px; color: #fff; }
-        .lede { font-size: 1.125rem; color: rgba(255,255,255,0.75); }
-        h2 { font-size: 1.625rem; font-weight: 700; margin: 48px 0 16px; color: #fff; letter-spacing: -0.01em; }
-        h3 { font-size: 1.25rem; font-weight: 700; margin: 28px 0 8px; color: #fff; }
-        p { margin-bottom: 18px; color: rgba(255,255,255,0.85); }
-        ol, ul { margin: 0 0 24px 24px; }
-        li { margin-bottom: 10px; color: rgba(255,255,255,0.85); }
-        li strong { color: #fff; }
-        .callout { background: rgba(255,255,255,0.05); border-left: 3px solid #6ab8ff; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 24px 0; }
-        .cta-box { background: linear-gradient(135deg, rgba(0,113,227,0.15), rgba(45,24,16,0.4)); border: 1px solid rgba(106,184,255,0.25); border-radius: 14px; padding: 24px; margin: 32px 0; text-align: center; }
-        .cta-box h3 { margin-top: 0; font-size: 1.125rem; }
-        .cta-box p { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-        .cta-box a { display: inline-block; background: #0071e3; color: #fff !important; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none !important; }
-        .cta-box a:hover { background: #0077ed; }
-        footer { border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 24px; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.875rem; }
-        @media (max-width: 600px) { h1 { font-size: 1.75rem; } h2 { font-size: 1.375rem; } article { padding: 24px 20px 60px; } }
-            /* Visual polish (2026-12) */
-        h2, h3 { line-height: 1.3; }
-        .topnav-link, .topnav-cta { white-space: nowrap; }
-        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=20261204">
 </head>
 <body>
-    <nav class="topnav">
-        <a href="/" class="topnav-brand"><img src="/app-icon.png" alt="OnDeckDJ icon" class="topnav-icon">OnDeckDJ</a>
-        <div class="topnav-right">
-            <a href="/blog/" class="topnav-link">← Blog</a>
-            <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-mlb" class="topnav-cta">Get the App</a>
-        </div>
-    </nav>
+    <nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <img src="/app-icon.png" alt="OnDeckDJ icon">
+      OnDeckDJ
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-mlb" class="nav-cta">Get the App</a>
+    </div>
+  </div>
+</nav>
 
     <article>
         <header class="article-header">
@@ -108,7 +82,7 @@
         </header>
 
         <div class="callout">
-            <p style="margin-bottom:0"><strong>How this page is sourced.</strong> Every 2026 song below comes from a club's official MLB.com walk-up page (via an Internet Archive copy saved during the season, since teams clear or update those pages in the offseason) or from a news report, linked next to each entry. We left out players whose 2026 song we couldn't pin down.</p>
+            <p class="mb-0"><strong>How this page is sourced.</strong> Every 2026 song below comes from a club's official MLB.com walk-up page (via an Internet Archive copy saved during the season, since teams clear or update those pages in the offseason) or from a news report, linked next to each entry. We left out players whose 2026 song we couldn't pin down.</p>
         </div>
 
         <h2>Where walk-up music came from</h2>
@@ -123,9 +97,9 @@
             <li><strong>Hip-hop/R&amp;B and rock together made up 51.6%</strong> of walk-out songs.</li>
             <li><strong>Latin music was 19.2%</strong>, more than double its 7.8% share of U.S. streams.</li>
             <li><strong>Pop was only 6.7%</strong> (vs. 12.4% of streams), and <strong>gospel was 6.2%</strong> (vs. 2.1%).</li>
-            <li>The most-used songs were two country tracks, <strong>"God's Country" (Blake Shelton)</strong> and <strong>"Loud and Heavy" (Cody Jinks)</strong>, tied at four players each. JAY-Z's "Young Forever" was next at three.</li>
+            <li>The most-used songs were two country tracks, <strong>“God's Country” (Blake Shelton)</strong> and <strong>“Loud and Heavy” (Cody Jinks)</strong>, tied at four players each. JAY-Z's “Young Forever” was next at three.</li>
             <li>The most-used artist was <strong>Bad Bunny</strong>: 10 players, and no two of them picked the same song.</li>
-            <li>Players lean old. 22.2% of walk-out songs came out before 2000 (vs. 12.4% of streams), and only 33.1% were from the last five years (vs. 47.9% of streams). The oldest was Dean Martin's "Mambo Italiano" from 1954. At the start of the season, no player was using a 2026 release.</li>
+            <li>Players lean old. 22.2% of walk-out songs came out before 2000 (vs. 12.4% of streams), and only 33.1% were from the last five years (vs. 47.9% of streams). The oldest was Dean Martin's “Mambo Italiano” from 1954. At the start of the season, no player was using a 2026 release.</li>
         </ul>
         <p>The study doesn't give a separate share for country.</p>
 
@@ -137,69 +111,69 @@
         <h2>2026 walk-up songs of MLB stars</h2>
         <p>These are each player's 2026 songs as listed by his club or reported during the season. Players often list two songs, and some switched mid-year. One note for youth coaches: MLB players don't pick with a kids' audience in mind, and many of these songs have explicit lyrics. Check the version before you use any of them.</p>
         <ul>
-            <li><strong>Shohei Ohtani</strong> (Dodgers): "The Show Goes On," Lupe Fiasco, on the <a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/dodgers/ballpark/music" target="_blank" rel="noopener">Dodgers' official list</a>. On Opening Day, though, <a href="https://dodgersnation.com/shohei-ohtanis-walk-up-song-revealed-before-opening-day/2026/03/25" target="_blank" rel="noopener">his 2025 song, Michael Bublé's &quot;Feeling Good,&quot; played</a>.</li>
-            <li><strong>Freddie Freeman</strong> (Dodgers): "Baila Conmigo" (feat. Kelly Ruiz), Dayvi &amp; Victor Cardenas (<a href="https://www.si.com/mlb/dodgers/onsi/news/freddie-freeman-reveals-walk-up-song-for-2026-season-01km4q5b9vdk" target="_blank" rel="noopener">SI</a>).</li>
-            <li><strong>Yoshinobu Yamamoto</strong> (Dodgers): "Frontier (Extended Mix)," VINAI &amp; SCNDL (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/dodgers/ballpark/music" target="_blank" rel="noopener">Dodgers page</a>).</li>
-            <li><strong>Aaron Judge</strong> (Yankees): debuted Ella Langley's "Choosin' Texas" at Yankee Stadium in May (<a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">The Big Lead</a>).</li>
-            <li><strong>Francisco Lindor</strong> (Mets): "My Girl," The Temptations, and "Ain't No Mountain High Enough," Marvin Gaye &amp; Tammi Terrell (<a href="https://web.archive.org/web/20260826000151/https://www.mlb.com/mets/ballpark/music" target="_blank" rel="noopener">Mets page</a>).</li>
-            <li><strong>Pete Alonso</strong> (Orioles): "BIRDS" by Turnstile, a Baltimore band, picked as a nod to his new city (<a href="https://www.thebanner.com/sports/orioles-mlb/orioles-pete-alonso-embracing-baltimore-turnstile-SZ7KOK2XNZDRZAPBQWQOXCOCZM/" target="_blank" rel="noopener">The Baltimore Banner</a>).</li>
-            <li><strong>Bobby Witt Jr.</strong> (Royals): "The Less I Know The Better," Tame Impala (<a href="https://web.archive.org/web/20260512065602/https://www.mlb.com/royals/ballpark/music" target="_blank" rel="noopener">Royals page</a>).</li>
-            <li><strong>Elly De La Cruz</strong> (Reds): "Real Guerrero," Secreto "El Famoso Biberón" (<a href="https://web.archive.org/web/20260801232131/https://www.mlb.com/reds/ballpark/music" target="_blank" rel="noopener">Reds page</a>).</li>
-            <li><strong>Paul Skenes</strong> (Pirates): "Cue Country Roads," Charles Wesley Godwin, a fellow West Virginian who took an early interest in his career (<a href="https://www.mlb.com/news/paul-skenes-and-braxton-ashcraft-show-their-lighter-sides-at-mlb-all-star-game" target="_blank" rel="noopener">MLB.com</a>).</li>
-            <li><strong>Cal Raleigh</strong> (Mariners): "Bad Luck," Zach Top (<a href="https://web.archive.org/web/20260720004742/https://www.mlb.com/mariners/ballpark/music" target="_blank" rel="noopener">Mariners page</a>).</li>
-            <li><strong>Julio Rodríguez</strong> (Mariners): "Fire Fire," Shimza, AR/CO &amp; Kasango (<a href="https://web.archive.org/web/20260720004742/https://www.mlb.com/mariners/ballpark/music" target="_blank" rel="noopener">Mariners page</a>).</li>
-            <li><strong>Tarik Skubal</strong> (Tigers): "Holy Grail," JAY-Z (<a href="https://web.archive.org/web/20260723073005/https://www.mlb.com/tigers/ballpark/music" target="_blank" rel="noopener">Tigers page</a>).</li>
-            <li><strong>Jose Altuve</strong> (Astros): "Volver," Piso 21, Marc Anthony &amp; Beéle, and "Firestone," Kygo (<a href="https://web.archive.org/web/20260722034016/https://www.mlb.com/astros/ballpark/music" target="_blank" rel="noopener">Astros page</a>).</li>
-            <li><strong>Yordan Alvarez</strong> (Astros): "Demasiado," Gente De Zona (<a href="https://web.archive.org/web/20260722034016/https://www.mlb.com/astros/ballpark/music" target="_blank" rel="noopener">Astros page</a>).</li>
-            <li><strong>Corbin Carroll</strong> (D-backs): "waves (Tame Impala Remix)," Miguel (<a href="https://web.archive.org/web/20260524041211/https://www.mlb.com/dbacks/ballpark/music" target="_blank" rel="noopener">D-backs page</a>).</li>
-            <li><strong>Matt Olson</strong> (Braves): "Hell At Night," BigXthaPlug feat. Ella Langley (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/braves/ballpark/music" target="_blank" rel="noopener">Braves page</a>).</li>
-            <li><strong>Junior Caminero</strong> (Rays): "L a k e n o s h i," Omar Courtz (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/rays/ballpark/music" target="_blank" rel="noopener">Rays page</a>).</li>
-            <li><strong>William Contreras</strong> (Brewers, World Series MVP): "Not Like Us," Kendrick Lamar (<a href="https://web.archive.org/web/20261028095040/https://www.mlb.com/brewers/ballpark/music" target="_blank" rel="noopener">Brewers page</a>).</li>
-            <li><strong>Jacob Misiorowski</strong> (Brewers): "I Came To Play," The Miz's WWE entrance theme (<a href="https://web.archive.org/web/20261028095040/https://www.mlb.com/brewers/ballpark/music" target="_blank" rel="noopener">Brewers page</a>).</li>
+            <li><strong>Shohei Ohtani</strong> (Dodgers): “The Show Goes On,” Lupe Fiasco, on the <a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/dodgers/ballpark/music" target="_blank" rel="noopener">Dodgers' official list</a>. On Opening Day, though, <a href="https://dodgersnation.com/shohei-ohtanis-walk-up-song-revealed-before-opening-day/2026/03/25" target="_blank" rel="noopener">his 2025 song, Michael Bublé's &quot;Feeling Good,&quot; played</a>.</li>
+            <li><strong>Freddie Freeman</strong> (Dodgers): “Baila Conmigo” (feat. Kelly Ruiz), Dayvi &amp; Victor Cardenas (<a href="https://www.si.com/mlb/dodgers/onsi/news/freddie-freeman-reveals-walk-up-song-for-2026-season-01km4q5b9vdk" target="_blank" rel="noopener">SI</a>).</li>
+            <li><strong>Yoshinobu Yamamoto</strong> (Dodgers): “Frontier (Extended Mix),” VINAI &amp; SCNDL (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/dodgers/ballpark/music" target="_blank" rel="noopener">Dodgers page</a>).</li>
+            <li><strong>Aaron Judge</strong> (Yankees): debuted Ella Langley's “Choosin' Texas” at Yankee Stadium in May (<a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">The Big Lead</a>).</li>
+            <li><strong>Francisco Lindor</strong> (Mets): “My Girl,” The Temptations, and “Ain't No Mountain High Enough,” Marvin Gaye &amp; Tammi Terrell (<a href="https://web.archive.org/web/20260826000151/https://www.mlb.com/mets/ballpark/music" target="_blank" rel="noopener">Mets page</a>).</li>
+            <li><strong>Pete Alonso</strong> (Orioles): “BIRDS” by Turnstile, a Baltimore band, picked as a nod to his new city (<a href="https://www.thebanner.com/sports/orioles-mlb/orioles-pete-alonso-embracing-baltimore-turnstile-SZ7KOK2XNZDRZAPBQWQOXCOCZM/" target="_blank" rel="noopener">The Baltimore Banner</a>).</li>
+            <li><strong>Bobby Witt Jr.</strong> (Royals): “The Less I Know The Better,” Tame Impala (<a href="https://web.archive.org/web/20260512065602/https://www.mlb.com/royals/ballpark/music" target="_blank" rel="noopener">Royals page</a>).</li>
+            <li><strong>Elly De La Cruz</strong> (Reds): “Real Guerrero,” Secreto “El Famoso Biberón” (<a href="https://web.archive.org/web/20260801232131/https://www.mlb.com/reds/ballpark/music" target="_blank" rel="noopener">Reds page</a>).</li>
+            <li><strong>Paul Skenes</strong> (Pirates): “Cue Country Roads,” Charles Wesley Godwin, a fellow West Virginian who took an early interest in his career (<a href="https://www.mlb.com/news/paul-skenes-and-braxton-ashcraft-show-their-lighter-sides-at-mlb-all-star-game" target="_blank" rel="noopener">MLB.com</a>).</li>
+            <li><strong>Cal Raleigh</strong> (Mariners): “Bad Luck,” Zach Top (<a href="https://web.archive.org/web/20260720004742/https://www.mlb.com/mariners/ballpark/music" target="_blank" rel="noopener">Mariners page</a>).</li>
+            <li><strong>Julio Rodríguez</strong> (Mariners): “Fire Fire,” Shimza, AR/CO &amp; Kasango (<a href="https://web.archive.org/web/20260720004742/https://www.mlb.com/mariners/ballpark/music" target="_blank" rel="noopener">Mariners page</a>).</li>
+            <li><strong>Tarik Skubal</strong> (Tigers): “Holy Grail,” JAY-Z (<a href="https://web.archive.org/web/20260723073005/https://www.mlb.com/tigers/ballpark/music" target="_blank" rel="noopener">Tigers page</a>).</li>
+            <li><strong>Jose Altuve</strong> (Astros): “Volver,” Piso 21, Marc Anthony &amp; Beéle, and “Firestone,” Kygo (<a href="https://web.archive.org/web/20260722034016/https://www.mlb.com/astros/ballpark/music" target="_blank" rel="noopener">Astros page</a>).</li>
+            <li><strong>Yordan Alvarez</strong> (Astros): “Demasiado,” Gente De Zona (<a href="https://web.archive.org/web/20260722034016/https://www.mlb.com/astros/ballpark/music" target="_blank" rel="noopener">Astros page</a>).</li>
+            <li><strong>Corbin Carroll</strong> (D-backs): “waves (Tame Impala Remix),” Miguel (<a href="https://web.archive.org/web/20260524041211/https://www.mlb.com/dbacks/ballpark/music" target="_blank" rel="noopener">D-backs page</a>).</li>
+            <li><strong>Matt Olson</strong> (Braves): “Hell At Night,” BigXthaPlug feat. Ella Langley (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/braves/ballpark/music" target="_blank" rel="noopener">Braves page</a>).</li>
+            <li><strong>Junior Caminero</strong> (Rays): “L a k e n o s h i,” Omar Courtz (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/rays/ballpark/music" target="_blank" rel="noopener">Rays page</a>).</li>
+            <li><strong>William Contreras</strong> (Brewers, World Series MVP): “Not Like Us,” Kendrick Lamar (<a href="https://web.archive.org/web/20261028095040/https://www.mlb.com/brewers/ballpark/music" target="_blank" rel="noopener">Brewers page</a>).</li>
+            <li><strong>Jacob Misiorowski</strong> (Brewers): “I Came To Play,” The Miz's WWE entrance theme (<a href="https://web.archive.org/web/20261028095040/https://www.mlb.com/brewers/ballpark/music" target="_blank" rel="noopener">Brewers page</a>).</li>
         </ul>
 
         <h3>Patterns worth noticing</h3>
         <ul>
-            <li><strong>Ella Langley had a big year at the plate.</strong> Besides Judge, Blue Jays slugger Kazuma Okamoto switched to "Choosin' Texas," and MLB.com wrote that <a href="https://www.mlb.com/bluejays/news/kazuma-okamoto-changes-walk-up-song-to-country-music-hit" target="_blank" rel="noopener">anyone who'd been to a ballpark this season had already heard it 20 times</a>. Langley is also featured on Olson's "Hell At Night." "Choosin' Texas" finished as the No. 1 song on <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot 100</a>.</li>
-            <li><strong>Faith music is a real category.</strong> That 6.2% gospel figure shows up on team pages: Marcus Semien and Kyle Stowers walked up to Brandon Lake songs, and Paul Goldschmidt to Crowder's "Grave Robber."</li>
-            <li><strong>Movie and wrestling themes still show up.</strong> AJ Blubaugh (Astros) used "Gonna Fly Now" from <em>Rocky</em>, Fernando Cruz (Yankees) used "Circle of Life" from <em>The Lion King</em>, and Reynaldo López (Braves) used the <em>Halloween</em> theme.</li>
-            <li><strong>Old songs still work.</strong> Reds catcher Jose Trevino walked up to Naughty by Nature's "Hip Hop Hooray," the same song Ken Griffey Jr. made famous in the '90s (<a href="https://web.archive.org/web/20260801232131/https://www.mlb.com/reds/ballpark/music" target="_blank" rel="noopener">Reds page</a>).</li>
+            <li><strong>Ella Langley had a big year at the plate.</strong> Besides Judge, Blue Jays slugger Kazuma Okamoto switched to “Choosin' Texas,” and MLB.com wrote that <a href="https://www.mlb.com/bluejays/news/kazuma-okamoto-changes-walk-up-song-to-country-music-hit" target="_blank" rel="noopener">anyone who'd been to a ballpark this season had already heard it 20 times</a>. Langley is also featured on Olson's “Hell At Night.” “Choosin' Texas” finished as the No. 1 song on <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot 100</a>.</li>
+            <li><strong>Faith music is a real category.</strong> That 6.2% gospel figure shows up on team pages: Marcus Semien and Kyle Stowers walked up to Brandon Lake songs, and Paul Goldschmidt to Crowder's “Grave Robber.”</li>
+            <li><strong>Movie and wrestling themes still show up.</strong> AJ Blubaugh (Astros) used “Gonna Fly Now” from <em>Rocky</em>, Fernando Cruz (Yankees) used “Circle of Life” from <em>The Lion King</em>, and Reynaldo López (Braves) used the <em>Halloween</em> theme.</li>
+            <li><strong>Old songs still work.</strong> Reds catcher Jose Trevino walked up to Naughty by Nature's “Hip Hop Hooray,” the same song Ken Griffey Jr. made famous in the '90s (<a href="https://web.archive.org/web/20260801232131/https://www.mlb.com/reds/ballpark/music" target="_blank" rel="noopener">Reds page</a>).</li>
         </ul>
 
         <h2>2026 walk-up moments</h2>
         <ul>
             <li><strong>The Brewers won it all.</strong> Milwaukee beat the Rays in five games for <a href="https://www.mlb.com/news/brewers-win-world-series-2026" target="_blank" rel="noopener">the franchise's first World Series title</a>, clinching on Oct. 28 at Tropicana Field. William Contreras was World Series MVP.</li>
-            <li><strong>A clubhouse anthem from TikTok.</strong> Milwaukee rapper Foenem's song "Milwaukee Brewers," which name-drops Misiorowski and Christian Yelich, became <a href="https://www.mlb.com/news/brewers-viral-song-theme-clubhouse-2026-world-series" target="_blank" rel="noopener">the team's unofficial postseason anthem</a>. It was a team song, not a walk-up, but it shows how fast a song can become part of a team's identity.</li>
+            <li><strong>A clubhouse anthem from TikTok.</strong> Milwaukee rapper Foenem's song “Milwaukee Brewers,” which name-drops Misiorowski and Christian Yelich, became <a href="https://www.mlb.com/news/brewers-viral-song-theme-clubhouse-2026-world-series" target="_blank" rel="noopener">the team's unofficial postseason anthem</a>. It was a team song, not a walk-up, but it shows how fast a song can become part of a team's identity.</li>
             <li><strong>Longoria's walk-up, one more time.</strong> Before World Series Game 4, Evan Longoria threw out the first pitch <a href="https://www.mlb.com/giants/news/evan-longoria-to-throw-first-pitch-at-world-series-game-4-2026" target="_blank" rel="noopener">to his walk-up song, Tantric's &quot;Down and Out&quot;</a>. The Rays then won that game 4-3 in 12 innings.</li>
             <li><strong>Alonso's return to Queens.</strong> Back at Citi Field with the Orioles in September, Alonso <a href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/09/15/pete-alonso-receives-thunderous-ovations-from-mets-fans-in-return-to-citi-field-with-orioles" target="_blank" rel="noopener">walked up to &quot;Layla&quot;</a>, hit his 300th home run and got a curtain call as a visitor.</li>
-            <li><strong>Judge goes country.</strong> His switch to "Choosin' Texas" was covered as <a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">an unexpected pick</a> for the Yankees' captain.</li>
+            <li><strong>Judge goes country.</strong> His switch to “Choosin' Texas” was covered as <a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">an unexpected pick</a> for the Yankees' captain.</li>
         </ul>
         <p>And one from the year before: during the Dodgers' 2025 title run, Roki Sasaki's entrance song <a href="https://www.mlb.com/news/roki-sasaki-s-warmup-music-for-closer-role-in-2025-playoffs" target="_blank" rel="noopener">&quot;Báilalo Rocky&quot; became a fan phenomenon</a>. Teammate Miguel Rojas had suggested it.</p>
 
         <h2>The legendary entrances, told right</h2>
         <p>A few songs became so tied to a player that you can't hear them without picturing him. These stories get garbled a lot online, so here they are with sources.</p>
 
-        <h3>Mariano Rivera: "Enter Sandman," Metallica</h3>
-        <p>Rivera first came in to "Enter Sandman" at Yankee Stadium on <a href="https://africa.espn.com/mlb/story/_/id/34629422/how-closer-entrances-became-show-stopping-mlb-entertainment" target="_blank" rel="noopener">July 16, 1999</a>, and it stayed his through his final season in 2013. He didn't pick it himself; <a href="https://www.mlb.com/news/mariano-rivera-synonymous-with-enter-sandman-c303010648" target="_blank" rel="noopener">the Yankees' scoreboard staff did</a>. He also didn't have it to himself. Billy Wagner used the same song starting in 1999 with the Astros and kept it when he joined the Mets in 2006, which <a href="https://blabbermouth.net/news/metallica-manager-to-mets-wagner-turn-up-the-volume" target="_blank" rel="noopener">caused a public fuss</a> with Yankees fans.</p>
+        <h3>Mariano Rivera: “Enter Sandman,” Metallica</h3>
+        <p>Rivera first came in to “Enter Sandman” at Yankee Stadium on <a href="https://africa.espn.com/mlb/story/_/id/34629422/how-closer-entrances-became-show-stopping-mlb-entertainment" target="_blank" rel="noopener">July 16, 1999</a>, and it stayed his through his final season in 2013. He didn't pick it himself; <a href="https://www.mlb.com/news/mariano-rivera-synonymous-with-enter-sandman-c303010648" target="_blank" rel="noopener">the Yankees' scoreboard staff did</a>. He also didn't have it to himself. Billy Wagner used the same song starting in 1999 with the Astros and kept it when he joined the Mets in 2006, which <a href="https://blabbermouth.net/news/metallica-manager-to-mets-wagner-turn-up-the-volume" target="_blank" rel="noopener">caused a public fuss</a> with Yankees fans.</p>
 
-        <h3>Trevor Hoffman: "Hells Bells," AC/DC</h3>
-        <p>Hoffman's "Hells Bells" entrance <a href="https://www.mlb.com/stories/trevor-hoffman-career-timeline" target="_blank" rel="noopener">debuted on July 25, 1998, at Qualcomm Stadium</a>, and it moved with the Padres to Petco Park when it opened in 2004. He entered to it in San Diego through 2008.</p>
+        <h3>Trevor Hoffman: “Hells Bells,” AC/DC</h3>
+        <p>Hoffman's “Hells Bells” entrance <a href="https://www.mlb.com/stories/trevor-hoffman-career-timeline" target="_blank" rel="noopener">debuted on July 25, 1998, at Qualcomm Stadium</a>, and it moved with the Padres to Petco Park when it opened in 2004. He entered to it in San Diego through 2008.</p>
 
-        <h3>Jonathan Papelbon: "I'm Shipping Up to Boston," Dropkick Murphys</h3>
+        <h3>Jonathan Papelbon: “I'm Shipping Up to Boston,” Dropkick Murphys</h3>
         <p>This one often gets credited to David Ortiz, but it was closer Jonathan Papelbon's entrance song. He famously <a href="https://africa.espn.com/mlb/story/_/id/34629422/how-closer-entrances-became-show-stopping-mlb-entertainment" target="_blank" rel="noopener">danced a jig to it</a> during the Red Sox's 2007 World Series run.</p>
 
-        <h3>Ken Griffey Jr.: "Hip Hop Hooray," Naughty by Nature</h3>
-        <p>Griffey's signature walk-up was the 1993 hit "Hip Hop Hooray," <a href="https://www.heraldnet.com/sports/with-mariners-walk-up-songs-every-nights-a-concert" target="_blank" rel="noopener">according to the Mariners' senior director of marketing</a>. When the Mariners inducted him into their Hall of Fame in 2013, <a href="https://www.arkansasonline.com/news/2013/aug/12/second-thoughts-20130812/" target="_blank" rel="noopener">he came out to it again</a>. One song, one player: that's how a walk-up becomes a signature.</p>
+        <h3>Ken Griffey Jr.: “Hip Hop Hooray,” Naughty by Nature</h3>
+        <p>Griffey's signature walk-up was the 1993 hit “Hip Hop Hooray,” <a href="https://www.heraldnet.com/sports/with-mariners-walk-up-songs-every-nights-a-concert" target="_blank" rel="noopener">according to the Mariners' senior director of marketing</a>. When the Mariners inducted him into their Hall of Fame in 2013, <a href="https://www.arkansasonline.com/news/2013/aug/12/second-thoughts-20130812/" target="_blank" rel="noopener">he came out to it again</a>. One song, one player: that's how a walk-up becomes a signature.</p>
 
         <h2>What 2026 means for picking songs in 2027</h2>
         <p>You don't need a stadium PA to borrow what works in the big leagues. Here's how to turn the 2026 season into better picks for your team:</p>
         <ol>
-            <li><strong>Use the clean or radio edit, every time.</strong> Many MLB walk-ups have explicit lyrics, and a big-league player's pick says nothing about whether it's right for a field full of 10-year-olds. Listen to the exact part you'll play before game day. Some of 2026's biggest ballpark songs, like "Choosin' Texas," are clean in their original version, so you don't have to give up on current hits.</li>
+            <li><strong>Use the clean or radio edit, every time.</strong> Many MLB walk-ups have explicit lyrics, and a big-league player's pick says nothing about whether it's right for a field full of 10-year-olds. Listen to the exact part you'll play before game day. Some of 2026's biggest ballpark songs, like “Choosin' Texas,” are clean in their original version, so you don't have to give up on current hits.</li>
             <li><strong>Start the song at the hook.</strong> The walk to the plate is short, so the part that plays has to be the part everyone knows. If a song opens with a slow intro, start it at the chorus or the beat drop. OnDeckDJ lets you set a start point for each player.</li>
             <li><strong>Newer isn't better.</strong> In 2026, MLB players picked pre-2000 songs far more often than people stream them, and nobody opened the season with a 2026 release. A song a kid loves, from any decade, beats whatever is on the chart this week.</li>
             <li><strong>Let it say something about the player.</strong> Alonso picked a Baltimore band for his new city. Skenes picked a fellow West Virginian. Lindor walks up to Motown classics. Let your players choose, then help them find a clean version of their pick.</li>
             <li><strong>Pick one song and stick with it.</strong> Rivera, Hoffman and Griffey are each remembered for one song. Keep a player's song all season and it becomes theirs.</li>
-            <li><strong>A singalong can belong to the whole team.</strong> In the 2023 postseason, Phillies fans sang Bryson Stott's walk-up, "AOK" by Tai Verdes, and <a href="https://www.mlb.com/news/phillies-fans-sing-bryson-stott-walkup-song-aok" target="_blank" rel="noopener">Philly Little Leaguers adopted it as their own</a>. A song the crowd can join in on is worth a lot.</li>
+            <li><strong>A singalong can belong to the whole team.</strong> In the 2023 postseason, Phillies fans sang Bryson Stott's walk-up, “AOK” by Tai Verdes, and <a href="https://www.mlb.com/news/phillies-fans-sing-bryson-stott-walkup-song-aok" target="_blank" rel="noopener">Philly Little Leaguers adopted it as their own</a>. A song the crowd can join in on is worth a lot.</li>
         </ol>
 
         <div class="cta-box">
@@ -226,8 +200,20 @@
     </article>
 
     <footer>
-        <p>© 2026 OnDeckDJ · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy-policy.html">Privacy</a></p>
-    </footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/#features">Features</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <a href="/guides/">Guides</a>
+    <a href="/leagues.html">Leagues</a>
+    <a href="/about.html">About</a>
+    <a href="/privacy-policy.html">Privacy</a>
+    <a href="/support.html">Support</a>
+    <a href="mailto:support@ondeckdj.app">Contact</a>
+  </div>
+  <p>© 2026 OnDeckDJ. All rights reserved.</p>
+</footer>
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

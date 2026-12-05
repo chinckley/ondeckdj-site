@@ -51,54 +51,27 @@
     }
     </script>
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0a1628; color: #f5f5f7; line-height: 1.7; }
-        a { color: #6ab8ff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .topnav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: rgba(10,22,40,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 10; }
-        .topnav-brand { font-weight: 700; color: #fff; font-size: 1.1rem; }
-        .topnav a { color: #fff; }
-        .topnav-cta { background: #0071e3; color: #fff !important; padding: 8px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; }
-        .topnav-cta:hover { background: #0077ed; text-decoration: none !important; }
-        .topnav-brand { display: flex; align-items: center; gap: 10px; }
-        .topnav-icon { width: 28px; height: 28px; border-radius: 6px; }
-        .topnav-right { display: flex; align-items: center; gap: 18px; }
-        .topnav-link { color: rgba(255,255,255,0.7) !important; font-size: 0.875rem; font-weight: 500; transition: color 0.15s; }
-        .topnav-link:hover { color: #fff !important; text-decoration: none !important; }
-        article { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
-        .article-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
-        .article-meta { font-size: 0.875rem; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
-        h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 16px; color: #fff; }
-        .lede { font-size: 1.125rem; color: rgba(255,255,255,0.75); }
-        h2 { font-size: 1.625rem; font-weight: 700; margin: 48px 0 16px; color: #fff; letter-spacing: -0.01em; }
-        h3 { font-size: 1.125rem; font-weight: 600; margin: 24px 0 8px; color: #fff; }
-        p { margin-bottom: 18px; color: rgba(255,255,255,0.85); }
-        ol, ul { margin: 0 0 24px 24px; }
-        li { margin-bottom: 10px; color: rgba(255,255,255,0.85); }
-        li strong { color: #fff; }
-        .cta-box { background: linear-gradient(135deg, rgba(0,113,227,0.15), rgba(45,24,16,0.4)); border: 1px solid rgba(106,184,255,0.25); border-radius: 14px; padding: 24px; margin: 32px 0; text-align: center; }
-        .cta-box h3 { margin-top: 0; font-size: 1.125rem; }
-        .cta-box p { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-        .cta-box a { display: inline-block; background: #0071e3; color: #fff !important; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none !important; }
-        .cta-box a:hover { background: #0077ed; }
-        .callout { background: rgba(255,255,255,0.05); border-left: 3px solid #6ab8ff; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 24px 0; }
-        footer { border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 24px; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.875rem; }
-        @media (max-width: 600px) { h1 { font-size: 1.75rem; } h2 { font-size: 1.375rem; } article { padding: 24px 20px 60px; } }
-            /* Visual polish (2026-12) */
-        h2, h3 { line-height: 1.3; }
-        .topnav-link, .topnav-cta { white-space: nowrap; }
-        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=20261204">
 </head>
 <body>
-    <nav class="topnav">
-        <a href="/" class="topnav-brand"><img src="/app-icon.png" alt="OnDeckDJ icon" class="topnav-icon">OnDeckDJ</a>
-        <div class="topnav-right">
-            <a href="/blog/" class="topnav-link">← Blog</a>
-            <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-youth" class="topnav-cta">Get the App</a>
-        </div>
-    </nav>
+    <nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <img src="/app-icon.png" alt="OnDeckDJ icon">
+      OnDeckDJ
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-youth" class="nav-cta">Get the App</a>
+    </div>
+  </div>
+</nav>
 
     <article>
         <header class="article-header">
@@ -109,87 +82,87 @@
 
         <h2>Why walk-up music matters more in youth ball</h2>
         <p>For kids, the walk to the plate is already a moment — they're nervous, parents are watching, the inning's on the line. Adding their song and their name in a stadium voice doesn't just hype them up; it tells them <em>you took the time</em>. It's why coaches who do walk-up music keep doing it, and why kids ask before every game whether you've got their song queued.</p>
-        <p>The catch: youth ball needs a tighter filter than the big leagues. No explicit lyrics, no songs that veer into adult themes mid-track, nothing that's going to get a parent pulling you aside. For this list, every song had to pass two checks: the main release is not marked explicit on Apple Music, and the full lyrics have no swearing (not even a "damn," "hell" or "hella") and no drinking, drugs, sex or violence. We also left out songs with gun or bullet imagery, even as a metaphor. Sports grit stays: "Eye of the Tiger" is about boxing, and "We Will Rock You" has "blood on your face." A lot of "family-friendly" favorites failed, and they're not here.</p>
+        <p>The catch: youth ball needs a tighter filter than the big leagues. No explicit lyrics, no songs that veer into adult themes mid-track, nothing that's going to get a parent pulling you aside. For this list, every song had to pass two checks: the main release is not marked explicit on Apple Music, and the full lyrics have no swearing (not even a “damn,” “hell” or “hella”) and no drinking, drugs, sex or violence. We also left out songs with gun or bullet imagery, even as a metaphor. Sports grit stays: “Eye of the Tiger” is about boxing, and “We Will Rock You” has “blood on your face.” A lot of “family-friendly” favorites failed, and they're not here.</p>
 
         <div class="callout">
             <strong>Coach's rule of thumb:</strong> Pick a song based on the chorus or hook, not the verse. You only get a few seconds before the batter is set, so set your start point on the most recognizable part of the song instead of waiting for the intro.
         </div>
 
         <h2>Pump-Up &amp; Hero Energy</h2>
-        <p>The classic "I'm here, time to do this" walk-up. Family-safe and stadium-loud.</p>
+        <p>The classic “I'm here, time to do this” walk-up. Family-safe and stadium-loud.</p>
         <ol>
-            <li><strong>"Dai Dai" — Shakira &amp; Burna Boy.</strong> The <a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">official 2026 FIFA World Cup anthem</a>, and it's built for athletes.</li>
-            <li><strong>"Livin' on a Prayer" — Bon Jovi.</strong> The bleachers carry the chorus for you.</li>
-            <li><strong>"Whatever It Takes" — Imagine Dragons.</strong> Determination on tap.</li>
-            <li><strong>"Sandstorm" — Darude.</strong> Instrumental, relentless and loud.</li>
-            <li><strong>"Victory" — Two Steps From Hell.</strong> Epic orchestral trailer music. No lyrics to worry about.</li>
-            <li><strong>"High Hopes" — Panic! at the Disco.</strong> The horn-driven hook is walk-up gold.</li>
-            <li><strong>"Eye of the Tiger" — Survivor.</strong> Yes, again. It works.</li>
-            <li><strong>"We Will Rock You" — Queen.</strong> The crowd does the stomp-stomp-clap for you.</li>
-            <li><strong>"We Are the Champions" — Queen.</strong> Big-game energy.</li>
-            <li><strong>"Stronger (What Doesn't Kill You)" — Kelly Clarkson.</strong> Anthemic.</li>
-            <li><strong>"Fight Song" — Rachel Platten.</strong> Pop hype with no edge.</li>
-            <li><strong>"NO L's" — Forrest Frank.</strong> Upbeat Christian hip-hop with a line about a home run "straight off of the bat."</li>
+            <li><strong>“Dai Dai” — Shakira &amp; Burna Boy.</strong> The <a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">official 2026 FIFA World Cup anthem</a>, and it's built for athletes.</li>
+            <li><strong>“Livin' on a Prayer” — Bon Jovi.</strong> The bleachers carry the chorus for you.</li>
+            <li><strong>“Whatever It Takes” — Imagine Dragons.</strong> Determination on tap.</li>
+            <li><strong>“Sandstorm” — Darude.</strong> Instrumental, relentless and loud.</li>
+            <li><strong>“Victory” — Two Steps From Hell.</strong> Epic orchestral trailer music. No lyrics to worry about.</li>
+            <li><strong>“High Hopes” — Panic! at the Disco.</strong> The horn-driven hook is walk-up gold.</li>
+            <li><strong>“Eye of the Tiger” — Survivor.</strong> Yes, again. It works.</li>
+            <li><strong>“We Will Rock You” — Queen.</strong> The crowd does the stomp-stomp-clap for you.</li>
+            <li><strong>“We Are the Champions” — Queen.</strong> Big-game energy.</li>
+            <li><strong>“Stronger (What Doesn't Kill You)” — Kelly Clarkson.</strong> Anthemic.</li>
+            <li><strong>“Fight Song” — Rachel Platten.</strong> Pop hype with no edge.</li>
+            <li><strong>“NO L's” — Forrest Frank.</strong> Upbeat Christian hip-hop with a line about a home run “straight off of the bat.”</li>
         </ol>
 
         <h2>Joy &amp; Smile-and-Swing</h2>
         <p>For the kid who plays for the love of it. Songs that make parents in the stands grin.</p>
         <ol start="13">
-            <li><strong>"Happy" — Pharrell Williams.</strong> Pure joy.</li>
-            <li><strong>"CAN'T STOP THE FEELING!" — Justin Timberlake.</strong> Universal smile.</li>
-            <li><strong>"Best Day of My Life" — American Authors.</strong> Cheerful walk-up.</li>
-            <li><strong>"Geronimo" — Sheppard.</strong> The "Bombs away!" hook is gold.</li>
-            <li><strong>"September" — Earth, Wind &amp; Fire.</strong> Good mood from the first bar.</li>
-            <li><strong>"On Top of the World" — Imagine Dragons.</strong> Confident and clean.</li>
-            <li><strong>"Walking on Sunshine" — Katrina &amp; The Waves.</strong> Classic.</li>
-            <li><strong>"Good Vibrations" — The Beach Boys.</strong> Throwback joy.</li>
-            <li><strong>"Sweet Caroline" — Neil Diamond.</strong> The parents will sing it for you.</li>
-            <li><strong>"Mr. Blue Sky" — Electric Light Orchestra.</strong> Sunny from the first line.</li>
-            <li><strong>"I'm Still Standing" — Elton John.</strong> For the kid who struck out last time up.</li>
-            <li><strong>"Celebration" — Kool &amp; The Gang.</strong> "Celebrate good times, come on!" does the announcing for you.</li>
+            <li><strong>“Happy” — Pharrell Williams.</strong> Pure joy.</li>
+            <li><strong>“CAN'T STOP THE FEELING!” — Justin Timberlake.</strong> Universal smile.</li>
+            <li><strong>“Best Day of My Life” — American Authors.</strong> Cheerful walk-up.</li>
+            <li><strong>“Geronimo” — Sheppard.</strong> The “Bombs away!” hook is gold.</li>
+            <li><strong>“September” — Earth, Wind &amp; Fire.</strong> Good mood from the first bar.</li>
+            <li><strong>“On Top of the World” — Imagine Dragons.</strong> Confident and clean.</li>
+            <li><strong>“Walking on Sunshine” — Katrina &amp; The Waves.</strong> Classic.</li>
+            <li><strong>“Good Vibrations” — The Beach Boys.</strong> Throwback joy.</li>
+            <li><strong>“Sweet Caroline” — Neil Diamond.</strong> The parents will sing it for you.</li>
+            <li><strong>“Mr. Blue Sky” — Electric Light Orchestra.</strong> Sunny from the first line.</li>
+            <li><strong>“I'm Still Standing” — Elton John.</strong> For the kid who struck out last time up.</li>
+            <li><strong>“Celebration” — Kool &amp; The Gang.</strong> “Celebrate good times, come on!” does the announcing for you.</li>
         </ol>
 
         <h2>Big &amp; Bold (Power Hitters)</h2>
         <p>For the kid who hits the loudest pop in the lineup.</p>
         <ol start="25">
-            <li><strong>"Roar" — Katy Perry.</strong> A great softball pick.</li>
-            <li><strong>"Firework" — Katy Perry.</strong> Big finish energy.</li>
-            <li><strong>"Rise Up" — Andra Day.</strong> Quiet build, big payoff. Set your start point on the chorus.</li>
-            <li><strong>"Born for This" — The Score.</strong> Big drums and a chant-along chorus.</li>
-            <li><strong>"Golden" — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> No. 6 on <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot 100</a>. Your players already know every word.</li>
-            <li><strong>"Unstoppable" — Sia.</strong> "I put my armor on" confidence.</li>
-            <li><strong>"Rise" — Katy Perry.</strong> Slow-burning and triumphant.</li>
-            <li><strong>"The Final Countdown" — Europe.</strong> That synth fanfare.</li>
-            <li><strong>"Kernkraft 400" — Zombie Nation.</strong> The stadium synth riff, with almost no words. (The act is Zombie Nation; the track is "Kernkraft 400".)</li>
+            <li><strong>“Roar” — Katy Perry.</strong> A great softball pick.</li>
+            <li><strong>“Firework” — Katy Perry.</strong> Big finish energy.</li>
+            <li><strong>“Rise Up” — Andra Day.</strong> Quiet build, big payoff. Set your start point on the chorus.</li>
+            <li><strong>“Born for This” — The Score.</strong> Big drums and a chant-along chorus.</li>
+            <li><strong>“Golden” — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> No. 6 on <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot 100</a>. Your players already know every word.</li>
+            <li><strong>“Unstoppable” — Sia.</strong> “I put my armor on” confidence.</li>
+            <li><strong>“Rise” — Katy Perry.</strong> Slow-burning and triumphant.</li>
+            <li><strong>“The Final Countdown” — Europe.</strong> That synth fanfare.</li>
+            <li><strong>“Kernkraft 400” — Zombie Nation.</strong> The stadium synth riff, with almost no words. (The act is Zombie Nation; the track is “Kernkraft 400”.)</li>
         </ol>
 
         <h2>Speed &amp; Lead-Off Energy</h2>
         <p>Quick, bright songs for the kid who's small but fast.</p>
         <ol start="34">
-            <li><strong>"Pompeii" — Bastille.</strong> The chanted "eh-eh-oh" hook is instant.</li>
-            <li><strong>"Let's Go" — Calvin Harris feat. Ne-Yo.</strong> The title says it all.</li>
-            <li><strong>"Take On Me" — a-ha.</strong> Synth opening = instant attention.</li>
-            <li><strong>"UP!" — Forrest Frank &amp; Connor Price.</strong> Bouncy Christian hip-hop, and it even has a line about swinging the bat.</li>
-            <li><strong>"Jump" — Van Halen.</strong> The keyboard riff everyone knows.</li>
-            <li><strong>"Footloose" — Kenny Loggins.</strong> Fast and impossible to stand still to.</li>
-            <li><strong>"All Star" — Smash Mouth.</strong> "Hey now, you're an all-star, get your game on, go play."</li>
-            <li><strong>"Levels" — Avicii.</strong> Fast and mostly instrumental, with one sampled line: "Sometimes I get a good feeling."</li>
+            <li><strong>“Pompeii” — Bastille.</strong> The chanted “eh-eh-oh” hook is instant.</li>
+            <li><strong>“Let's Go” — Calvin Harris feat. Ne-Yo.</strong> The title says it all.</li>
+            <li><strong>“Take On Me” — a-ha.</strong> Synth opening = instant attention.</li>
+            <li><strong>“UP!” — Forrest Frank &amp; Connor Price.</strong> Bouncy Christian hip-hop, and it even has a line about swinging the bat.</li>
+            <li><strong>“Jump” — Van Halen.</strong> The keyboard riff everyone knows.</li>
+            <li><strong>“Footloose” — Kenny Loggins.</strong> Fast and impossible to stand still to.</li>
+            <li><strong>“All Star” — Smash Mouth.</strong> “Hey now, you're an all-star, get your game on, go play.”</li>
+            <li><strong>“Levels” — Avicii.</strong> Fast and mostly instrumental, with one sampled line: “Sometimes I get a good feeling.”</li>
         </ol>
 
         <h2>Movie &amp; TV Music (Underrated Walk-Up Gold)</h2>
         <p>Music from movies kids know. Big audio identity, and the themes have no lyrics at all.</p>
         <ol start="42">
-            <li><strong>"Main Title" from <em>Star Wars</em> — John Williams.</strong> The kid who arrives with a Force entrance.</li>
-            <li><strong>"Raiders March" (<em>Indiana Jones</em>) — John Williams.</strong> Adventure-mode walk-up.</li>
-            <li><strong>"Theme from Jurassic Park" — John Williams.</strong> For the dramatic kid.</li>
-            <li><strong>"The Avengers" — Alan Silvestri.</strong> Hero arrival.</li>
-            <li><strong>"Mission: Impossible" (theme) — Lalo Schifrin.</strong> Closer or pitcher entrance.</li>
-            <li><strong>"He's a Pirate" (<em>Pirates of the Caribbean</em>) — Klaus Badelt.</strong> Drum-heavy walk-up.</li>
-            <li><strong>"Gonna Fly Now" (<em>Rocky</em>) — Bill Conti.</strong> Underdog energy, all-time.</li>
-            <li><strong>"Hedwig's Theme" (<em>Harry Potter</em>) — John Williams.</strong> For the kid who plays like magic.</li>
-            <li><strong>"The Place Where Dreams Come True" (<em>Field of Dreams</em>) — James Horner.</strong> For the last game of the season. It's long and gentle, so set your start point on the theme.</li>
-            <li><strong>"We Don't Talk About Bruno" — the cast of <em>Encanto</em>.</strong> Every kid on the bench will sing along.</li>
-            <li><strong>"You're Welcome" (<em>Moana</em>) — Dwayne Johnson.</strong> Swagger for the little ones.</li>
+            <li><strong>“Main Title” from <em>Star Wars</em> — John Williams.</strong> The kid who arrives with a Force entrance.</li>
+            <li><strong>“Raiders March” (<em>Indiana Jones</em>) — John Williams.</strong> Adventure-mode walk-up.</li>
+            <li><strong>“Theme from Jurassic Park” — John Williams.</strong> For the dramatic kid.</li>
+            <li><strong>“The Avengers” — Alan Silvestri.</strong> Hero arrival.</li>
+            <li><strong>“Mission: Impossible” (theme) — Lalo Schifrin.</strong> Closer or pitcher entrance.</li>
+            <li><strong>“He's a Pirate” (<em>Pirates of the Caribbean</em>) — Klaus Badelt.</strong> Drum-heavy walk-up.</li>
+            <li><strong>“Gonna Fly Now” (<em>Rocky</em>) — Bill Conti.</strong> Underdog energy, all-time.</li>
+            <li><strong>“Hedwig's Theme” (<em>Harry Potter</em>) — John Williams.</strong> For the kid who plays like magic.</li>
+            <li><strong>“The Place Where Dreams Come True” (<em>Field of Dreams</em>) — James Horner.</strong> For the last game of the season. It's long and gentle, so set your start point on the theme.</li>
+            <li><strong>“We Don't Talk About Bruno” — the cast of <em>Encanto</em>.</strong> Every kid on the bench will sing along.</li>
+            <li><strong>“You're Welcome” (<em>Moana</em>) — Dwayne Johnson.</strong> Swagger for the little ones.</li>
         </ol>
 
         <div class="cta-box">
@@ -201,22 +174,22 @@
         <h2>Country &amp; Ballpark Classics</h2>
         <p>Country walk-ups are tricky for kids, because so many of them mention drinking. These don't, and the ballpark classics round it out.</p>
         <ol start="53">
-            <li><strong>"Life Is a Highway" — Rascal Flatts.</strong> The version from Pixar's <em>Cars</em>.</li>
-            <li><strong>"Mountain Music" — Alabama.</strong> It even mentions playing baseball with sawmill slabs for bats.</li>
-            <li><strong>"Turn This Truck Around" — Jordan Davis.</strong> Easy, upbeat, and on <a href="https://www.billboard.com/charts/year-end/2026/hot-country-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot Country Songs</a> chart.</li>
-            <li><strong>"God Bless the U.S.A." — Lee Greenwood.</strong> Tournament-special vibe.</li>
-            <li><strong>"Centerfield" — John Fogerty.</strong> "Put me in, coach, I'm ready to play today." Made for this.</li>
-            <li><strong>"Take Me Out to the Ball Game."</strong> Any recording works. The ballpark song every kid already knows.</li>
+            <li><strong>“Life Is a Highway” — Rascal Flatts.</strong> The version from Pixar's <em>Cars</em>.</li>
+            <li><strong>“Mountain Music” — Alabama.</strong> It even mentions playing baseball with sawmill slabs for bats.</li>
+            <li><strong>“Turn This Truck Around” — Jordan Davis.</strong> Easy, upbeat, and on <a href="https://www.billboard.com/charts/year-end/2026/hot-country-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot Country Songs</a> chart.</li>
+            <li><strong>“God Bless the U.S.A.” — Lee Greenwood.</strong> Tournament-special vibe.</li>
+            <li><strong>“Centerfield” — John Fogerty.</strong> “Put me in, coach, I'm ready to play today.” Made for this.</li>
+            <li><strong>“Take Me Out to the Ball Game.”</strong> Any recording works. The ballpark song every kid already knows.</li>
         </ol>
 
         <h2>For the Closer (Pitcher Walk-Out)</h2>
         <p>If your kid is taking the mound, the bullpen walk-out is its own moment.</p>
         <ol start="59">
-            <li><strong>"The Imperial March" — John Williams.</strong> Darth Vader's theme. No words, pure intimidation.</li>
-            <li><strong>"Sweet Child O' Mine" — Guns N' Roses.</strong> The opening riff is the whole song for walk-up purposes.</li>
+            <li><strong>“The Imperial March” — John Williams.</strong> Darth Vader's theme. No words, pure intimidation.</li>
+            <li><strong>“Sweet Child O' Mine” — Guns N' Roses.</strong> The opening riff is the whole song for walk-up purposes.</li>
         </ol>
 
-        <p><strong>Why some favorites aren't here:</strong> we cut songs that often show up on "clean" lists but fail a full-lyric check. "Hey Ya!" has a sexual line; "Uptown Funk" has "hot damn" and a liquor line; "Old Town Road" mentions lean (a codeine drink); "Wagon Wheel" has "a nice long toke"; "Hells Bells" sings about taking you to hell; "Hall of Fame" says you can "walk straight through hell"; "Take Me Home, Country Roads" has "moonshine"; "Shake It Off" has "hella good hair"; "Believer" ("let the bullets fly") and "Thunder" ("young gun") use gun imagery; and "Centuries" has "bruises on your thighs." They're great songs. They're just not clean.</p>
+        <p><strong>Why some favorites aren't here:</strong> we cut songs that often show up on “clean” lists but fail a full-lyric check. “Hey Ya!” has a sexual line; “Uptown Funk” has “hot damn” and a liquor line; “Old Town Road” mentions lean (a codeine drink); “Wagon Wheel” has “a nice long toke”; “Hells Bells” sings about taking you to hell; “Hall of Fame” says you can “walk straight through hell”; “Take Me Home, Country Roads” has “moonshine”; “Shake It Off” has “hella good hair”; “Believer” (“let the bullets fly”) and “Thunder” (“young gun”) use gun imagery; and “Centuries” has “bruises on your thighs.” They're great songs. They're just not clean.</p>
 
         <h2>How to actually pick a song for your kid</h2>
         <p>Here's a coach's workflow. Pick the song <em>with</em> the kid, not for them — but steer with these questions:</p>
@@ -224,12 +197,12 @@
             <li><strong>What music do they listen to in the car?</strong> The right walk-up is something they already love, not something an adult thinks is cool.</li>
             <li><strong>Is the chorus the loudest part?</strong> If yes, that's a candidate. If the verse is louder than the chorus, the walk-up will fizzle.</li>
             <li><strong>Does the first 8 seconds tell you what the song is?</strong> If a parent in the stands needs the full chorus to recognize the song, the walk-up window is over before it lands.</li>
-            <li><strong>Is it actually clean?</strong> Apple Music and Spotify mark explicit tracks with an "E", but an unmarked song can still have a "damn" or a drinking line. Read the full lyrics before you load a new one.</li>
+            <li><strong>Is it actually clean?</strong> Apple Music and Spotify mark explicit tracks with an “E”, but an unmarked song can still have a “damn” or a drinking line. Read the full lyrics before you load a new one.</li>
         </ul>
 
         <h2>The OnDeckDJ workflow for youth coaches</h2>
         <p>One reason walk-up music doesn't happen at most Little League games is the logistics. You're coaching, you're setting the lineup, you've got 12 nervous kids, and now you also need to be cueing songs from your phone? It falls apart.</p>
-        <p><strong>OnDeckDJ</strong> is designed for exactly this. You add your players once, pick a song for each from Apple Music or your local library, generate a quick AI announcer voice ("Now batting, number 4, Lily Rodriguez"), and on game day you tap a single button per batter. The announcer plays, the song fades in, the volume ducks for the announcement, then snaps back. Big buttons. No fumbling.</p>
+        <p><strong>OnDeckDJ</strong> is designed for exactly this. You add your players once, pick a song for each from Apple Music or your local library, generate a quick AI announcer voice (“Now batting, number 4, Lily Rodriguez”), and on game day you tap a single button per batter. The announcer plays, the song fades in, the volume ducks for the announcement, then snaps back. Big buttons. No fumbling.</p>
 
         <p>Free to start with one team and 15 voice credits — enough for a 12-player roster. Pro is a one-time $9.99, no subscription, no account.</p>
 
@@ -239,7 +212,7 @@
             <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-youth">Get OnDeckDJ</a>
         </div>
 
-        <p>Want a full breakdown by genre and position? See our <a href="/blog/100-best-baseball-walk-up-songs-2026.html">100 Best Baseball Walk-Up Songs for 2027</a> list, including categories for power hitters, lead-off batters, closers, and more. For the maximum-energy "make-the-crowd-stand-up" picks, see <a href="/blog/best-hype-walk-up-songs-baseball-2026.html">Best Hype Walk-Up Songs for Baseball (2027)</a>.</p>
+        <p>Want a full breakdown by genre and position? See our <a href="/blog/100-best-baseball-walk-up-songs-2026.html">100 Best Baseball Walk-Up Songs for 2027</a> list, including categories for power hitters, lead-off batters, closers, and more. For the maximum-energy “make-the-crowd-stand-up” picks, see <a href="/blog/best-hype-walk-up-songs-baseball-2026.html">Best Hype Walk-Up Songs for Baseball (2027)</a>.</p>
 
         <p><strong>A note for Canadian coaches:</strong> the vocabulary differs north of the border. What Americans call Little League or youth baseball is usually <em>minor ball</em> or minor baseball in Canada, travel or select teams are <em>rep ball</em>, and the recreational tier is <em>house league</em>. The songs are the same; only the labels change.</p>
 
@@ -254,8 +227,20 @@
     </article>
 
     <footer>
-        <p>© 2026 OnDeckDJ · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy-policy.html">Privacy</a> </p>
-    </footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/#features">Features</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <a href="/guides/">Guides</a>
+    <a href="/leagues.html">Leagues</a>
+    <a href="/about.html">About</a>
+    <a href="/privacy-policy.html">Privacy</a>
+    <a href="/support.html">Support</a>
+    <a href="mailto:support@ondeckdj.app">Contact</a>
+  </div>
+  <p>© 2026 OnDeckDJ. All rights reserved.</p>
+</footer>
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

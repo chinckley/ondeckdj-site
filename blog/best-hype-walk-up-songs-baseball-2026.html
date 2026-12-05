@@ -49,53 +49,27 @@
     }
     </script>
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0a1628; color: #f5f5f7; line-height: 1.7; }
-        a { color: #6ab8ff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .topnav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: rgba(10,22,40,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 10; }
-        .topnav-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #fff; font-size: 1.1rem; }
-        .topnav-icon { width: 28px; height: 28px; border-radius: 6px; }
-        .topnav a { color: #fff; }
-        .topnav-right { display: flex; align-items: center; gap: 18px; }
-        .topnav-link { color: rgba(255,255,255,0.7) !important; font-size: 0.875rem; font-weight: 500; }
-        .topnav-link:hover { color: #fff !important; text-decoration: none !important; }
-        .topnav-cta { background: #0071e3; color: #fff !important; padding: 8px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; }
-        .topnav-cta:hover { background: #0077ed; text-decoration: none !important; }
-        article { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
-        .article-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
-        .article-meta { font-size: 0.875rem; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
-        h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 16px; color: #fff; }
-        .lede { font-size: 1.125rem; color: rgba(255,255,255,0.75); }
-        h2 { font-size: 1.625rem; font-weight: 700; margin: 48px 0 16px; color: #fff; letter-spacing: -0.01em; }
-        h3 { font-size: 1.125rem; font-weight: 600; margin: 24px 0 8px; color: #fff; }
-        p { margin-bottom: 18px; color: rgba(255,255,255,0.85); }
-        ol, ul { margin: 0 0 24px 24px; }
-        li { margin-bottom: 10px; color: rgba(255,255,255,0.85); }
-        li strong { color: #fff; }
-        .callout { background: rgba(255,255,255,0.05); border-left: 3px solid #6ab8ff; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 24px 0; }
-        .cta-box { background: linear-gradient(135deg, rgba(0,113,227,0.15), rgba(45,24,16,0.4)); border: 1px solid rgba(106,184,255,0.25); border-radius: 14px; padding: 24px; margin: 32px 0; text-align: center; }
-        .cta-box h3 { margin-top: 0; font-size: 1.125rem; }
-        .cta-box p { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-        .cta-box a { display: inline-block; background: #0071e3; color: #fff !important; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none !important; }
-        .cta-box a:hover { background: #0077ed; }
-        footer { border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 24px; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.875rem; }
-        @media (max-width: 600px) { h1 { font-size: 1.75rem; } h2 { font-size: 1.375rem; } article { padding: 24px 20px 60px; } }
-            /* Visual polish (2026-12) */
-        h2, h3 { line-height: 1.3; }
-        .topnav-link, .topnav-cta { white-space: nowrap; }
-        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=20261204">
 </head>
 <body>
-    <nav class="topnav">
-        <a href="/" class="topnav-brand"><img src="/app-icon.png" alt="OnDeckDJ icon" class="topnav-icon">OnDeckDJ</a>
-        <div class="topnav-right">
-            <a href="/blog/" class="topnav-link">← Blog</a>
-            <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-hype" class="topnav-cta">Get the App</a>
-        </div>
-    </nav>
+    <nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <img src="/app-icon.png" alt="OnDeckDJ icon">
+      OnDeckDJ
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-hype" class="nav-cta">Get the App</a>
+    </div>
+  </div>
+</nav>
 
     <article>
         <header class="article-header">
@@ -121,64 +95,64 @@
         <h2>Top hype hip-hop walk-up songs</h2>
         <p>Hip-hop led the most detailed published count of MLB walk-up genres, at about 36% of all songs in 2016 (<a href="https://www.baseballprospectus.com/?p=28699" target="_blank" rel="noopener">Baseball Prospectus</a>). Most of these are explicit, so check the tag next to each one before a youth game.</p>
         <ol>
-            <li><strong>"Lose Yourself" — Eminem</strong> (explicit — clean edit available). It opens with a slow build. The spoken "Look, if you had one shot" starts around 0:34 and the first verse around 0:53, so set your start point at one of those. The all-time hype template.</li>
-            <li><strong>"'Till I Collapse" — Eminem feat. Nate Dogg</strong> (explicit). The stomp-clap beat that opens the song is the whole walk-up. No words needed.</li>
-            <li><strong>"Sicko Mode" — Travis Scott</strong> (explicit). The beat switch is one of the most recognizable moments in modern hip-hop. Start the song there.</li>
-            <li><strong>"HUMBLE." — Kendrick Lamar</strong> (explicit). The piano line hits from the first second. The "be humble… sit down" hook doesn't arrive until about 0:58, so start there if you want the chant.</li>
-            <li><strong>"Power" — Kanye West</strong> (explicit). The chorus literally chants "POWER." It does the work for you.</li>
-            <li><strong>"All of the Lights" — Kanye West</strong> (explicit). The horn fanfare sounds like a stadium intro by design.</li>
-            <li><strong>"X Gon' Give It to Ya" — DMX</strong> (explicit). Opens on DMX's barks and goes straight into the verse. Pure intimidation.</li>
-            <li><strong>"Mo Bamba" — Sheck Wes</strong> (explicit). A word-of-mouth top-10 hit that became a college-football stadium staple (<a href="https://en.wikipedia.org/wiki/Mo_Bamba_(song)" target="_blank" rel="noopener">background</a>). Still loud, still chaotic.</li>
-            <li><strong>"Ran To Atlanta" — Drake feat. Future &amp; Molly Santana</strong> (explicit — clean edit available). New for 2027: No. 10 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-rap-songs/" target="_blank" rel="noopener">2026 year-end Hot Rap Songs</a> chart.</li>
-            <li><strong>"Texas" — BigXthaPlug.</strong> Heavy, slow-rolling Texas rap. Grayson Rodriguez walked up to it for the Angels in 2026 (<a href="https://www.mlb.com/entertainment/walk-up/laa" target="_blank" rel="noopener">MLB.com</a>). Apple lists it as not explicit, but preview it before a youth game.</li>
-            <li><strong>"tv off" — Kendrick Lamar feat. Lefty Gunplay</strong> (explicit — clean edit available). In 2026 a 3-year-old's Little League walk-up strut to it went viral (<a href="https://www.goodmorningamerica.com/family/story/3-year-steals-show-viral-walk-song-strut-132092682" target="_blank" rel="noopener">GMA</a>). For kids, use the clean edit only.</li>
+            <li><strong>“Lose Yourself” — Eminem</strong> (explicit — clean edit available). It opens with a slow build. The spoken “Look, if you had one shot” starts around 0:34 and the first verse around 0:53, so set your start point at one of those. The all-time hype template.</li>
+            <li><strong>“'Till I Collapse” — Eminem feat. Nate Dogg</strong> (explicit). The stomp-clap beat that opens the song is the whole walk-up. No words needed.</li>
+            <li><strong>“Sicko Mode” — Travis Scott</strong> (explicit). The beat switch is one of the most recognizable moments in modern hip-hop. Start the song there.</li>
+            <li><strong>“HUMBLE.” — Kendrick Lamar</strong> (explicit). The piano line hits from the first second. The “be humble… sit down” hook doesn't arrive until about 0:58, so start there if you want the chant.</li>
+            <li><strong>“Power” — Kanye West</strong> (explicit). The chorus literally chants “POWER.” It does the work for you.</li>
+            <li><strong>“All of the Lights” — Kanye West</strong> (explicit). The horn fanfare sounds like a stadium intro by design.</li>
+            <li><strong>“X Gon' Give It to Ya” — DMX</strong> (explicit). Opens on DMX's barks and goes straight into the verse. Pure intimidation.</li>
+            <li><strong>“Mo Bamba” — Sheck Wes</strong> (explicit). A word-of-mouth top-10 hit that became a college-football stadium staple (<a href="https://en.wikipedia.org/wiki/Mo_Bamba_(song)" target="_blank" rel="noopener">background</a>). Still loud, still chaotic.</li>
+            <li><strong>“Ran To Atlanta” — Drake feat. Future &amp; Molly Santana</strong> (explicit — clean edit available). New for 2027: No. 10 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-rap-songs/" target="_blank" rel="noopener">2026 year-end Hot Rap Songs</a> chart.</li>
+            <li><strong>“Texas” — BigXthaPlug.</strong> Heavy, slow-rolling Texas rap. Grayson Rodriguez walked up to it for the Angels in 2026 (<a href="https://www.mlb.com/entertainment/walk-up/laa" target="_blank" rel="noopener">MLB.com</a>). Apple lists it as not explicit, but preview it before a youth game.</li>
+            <li><strong>“tv off” — Kendrick Lamar feat. Lefty Gunplay</strong> (explicit — clean edit available). In 2026 a 3-year-old's Little League walk-up strut to it went viral (<a href="https://www.goodmorningamerica.com/family/story/3-year-steals-show-viral-walk-song-strut-132092682" target="_blank" rel="noopener">GMA</a>). For kids, use the clean edit only.</li>
         </ol>
 
         <h2>Top hype rock walk-up songs</h2>
         <p>Rock hype walk-ups skew older but never get old. The big riff, the drum opener and the singalong chorus built the template that every other genre on this list borrows.</p>
         <ol start="12">
-            <li><strong>"Thunderstruck" — AC/DC.</strong> The picked guitar riff and the "Thunder!" chant build until the whole ballpark is in on it. Clean.</li>
-            <li><strong>"Welcome to the Jungle" — Guns N' Roses.</strong> Slash's guitar opens the song and sets the tone instantly.</li>
-            <li><strong>"Crazy Train" — Ozzy Osbourne.</strong> "All aboard!" and the riff. Made for stadiums. Clean.</li>
-            <li><strong>"Kickstart My Heart" — Mötley Crüe.</strong> Pure speed: revving guitars and a chorus built for a sprint to the box. Not for youth games: it has "kickin' ass" and a line about getting high.</li>
-            <li><strong>"Bulls on Parade" — Rage Against the Machine.</strong> Opens on a heavy, grinding guitar riff. (Tom Morello's famous turntable-style "scratch" is his guitar solo in the middle of the song, per <a href="https://en.wikipedia.org/wiki/Bulls_on_Parade" target="_blank" rel="noopener">Wikipedia</a>. Set a start point there if you want it.)</li>
-            <li><strong>"Killing in the Name" — Rage Against the Machine</strong> (explicit). Tom Morello's riff is enormous, but the song's refrain is profanity. Adult leagues and older players only.</li>
-            <li><strong>"Renegade" — Styx.</strong> Opens with an a cappella vocal, then the riff kicks in. A slow-burn build that pays off. Clean.</li>
-            <li><strong>"Believer" — Imagine Dragons.</strong> Pounding drums and a shouted hook from the first line.</li>
-            <li><strong>"Thunder" — Imagine Dragons.</strong> The "Thunder!" vocal hook is the whole song.</li>
-            <li><strong>"Centuries" — Fall Out Boy.</strong> A stadium-sized chorus.</li>
+            <li><strong>“Thunderstruck” — AC/DC.</strong> The picked guitar riff and the “Thunder!” chant build until the whole ballpark is in on it. Clean.</li>
+            <li><strong>“Welcome to the Jungle” — Guns N' Roses.</strong> Slash's guitar opens the song and sets the tone instantly.</li>
+            <li><strong>“Crazy Train” — Ozzy Osbourne.</strong> “All aboard!” and the riff. Made for stadiums. Clean.</li>
+            <li><strong>“Kickstart My Heart” — Mötley Crüe.</strong> Pure speed: revving guitars and a chorus built for a sprint to the box. Not for youth games: it has “kickin' ass” and a line about getting high.</li>
+            <li><strong>“Bulls on Parade” — Rage Against the Machine.</strong> Opens on a heavy, grinding guitar riff. (Tom Morello's famous turntable-style “scratch” is his guitar solo in the middle of the song, per <a href="https://en.wikipedia.org/wiki/Bulls_on_Parade" target="_blank" rel="noopener">Wikipedia</a>. Set a start point there if you want it.)</li>
+            <li><strong>“Killing in the Name” — Rage Against the Machine</strong> (explicit). Tom Morello's riff is enormous, but the song's refrain is profanity. Adult leagues and older players only.</li>
+            <li><strong>“Renegade” — Styx.</strong> Opens with an a cappella vocal, then the riff kicks in. A slow-burn build that pays off. Clean.</li>
+            <li><strong>“Believer” — Imagine Dragons.</strong> Pounding drums and a shouted hook from the first line.</li>
+            <li><strong>“Thunder” — Imagine Dragons.</strong> The “Thunder!” vocal hook is the whole song.</li>
+            <li><strong>“Centuries” — Fall Out Boy.</strong> A stadium-sized chorus.</li>
         </ol>
 
         <h2>Top hype EDM and electronic walk-up songs</h2>
         <p>EDM producers build tracks around a drop, which is exactly what a walk-up needs. Set the start point a beat before the drop and let it land as the batter reaches the box.</p>
         <ol start="22">
-            <li><strong>"Levels" — Avicii.</strong> That synth lead is one of the most recognizable hooks in EDM. Clean.</li>
-            <li><strong>"Animals" — Martin Garrix.</strong> Pure drop energy and almost no lyrics. Load the instrumental original; some versions add a profane vocal.</li>
-            <li><strong>"Sandstorm" — Darude.</strong> The eternally memed build-up. The crowd will lose it. Instrumental.</li>
-            <li><strong>"Don't You Worry Child" — Swedish House Mafia feat. John Martin.</strong> The piano and synth lead are pure anthem. Clean.</li>
-            <li><strong>"Titanium" — David Guetta feat. Sia.</strong> Sia's chorus is built for arena moments. Start at the chorus. Clean.</li>
+            <li><strong>“Levels” — Avicii.</strong> That synth lead is one of the most recognizable hooks in EDM. Clean.</li>
+            <li><strong>“Animals” — Martin Garrix.</strong> Pure drop energy and almost no lyrics. Load the instrumental original; some versions add a profane vocal.</li>
+            <li><strong>“Sandstorm” — Darude.</strong> The eternally memed build-up. The crowd will lose it. Instrumental.</li>
+            <li><strong>“Don't You Worry Child” — Swedish House Mafia feat. John Martin.</strong> The piano and synth lead are pure anthem. Clean.</li>
+            <li><strong>“Titanium” — David Guetta feat. Sia.</strong> Sia's chorus is built for arena moments. Start at the chorus. Clean.</li>
         </ol>
 
         <h2>Top hype country walk-up songs</h2>
-        <p>Country isn't usually called "hype," but in MLB the single most-used walk-up songs are often country. At the start of the 2026 season, the top song was a tie between two country tracks (<a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">Can't Get Much Higher</a>).</p>
+        <p>Country isn't usually called “hype,” but in MLB the single most-used walk-up songs are often country. At the start of the 2026 season, the top song was a tie between two country tracks (<a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">Can't Get Much Higher</a>).</p>
         <ol start="27">
-            <li><strong>"Choosin' Texas" — Ella Langley.</strong> New for 2027 and the song of the year: No. 1 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">2026 year-end Hot 100</a>. Aaron Judge debuted it as his walk-up at Yankee Stadium in May 2026 (<a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">The Big Lead</a>). More swagger than speed, and everyone in the stands knows it. Clean.</li>
-            <li><strong>"Hell At Night" — BigXthaPlug &amp; Ella Langley.</strong> New for 2027: a country-rap crossover that hit No. 4 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-rap-songs/" target="_blank" rel="noopener">2026 year-end Hot Rap Songs</a>. Matt Olson walked up to it in Atlanta (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/braves/ballpark/music" target="_blank" rel="noopener">Braves walk-up list</a>). Apple lists it as not explicit, but "Hell" is in the title, so keep it for older players.</li>
-            <li><strong>"Loud and Heavy" — Cody Jinks.</strong> Slow, heavy and menacing. It tied as the most-used MLB walk-up at the start of the 2026 season (<a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">Can't Get Much Higher</a>). Clean.</li>
-            <li><strong>"White Horse" — Chris Stapleton.</strong> A blistering guitar riff. It was the top country pick across published 2025 team walk-up lists (<a href="https://savingcountrymusic.com/chris-stapleton-johnny-cash-luke-combs-lead-2025-mlb-walk-up-songs/" target="_blank" rel="noopener">Saving Country Music</a>). Clean.</li>
-            <li><strong>"Last Night" — Morgan Wallen</strong> (explicit — clean edit available). Instantly recognizable and a big singalong.</li>
-            <li><strong>"Cruise" — Florida Georgia Line.</strong> A feel-good stomper. If you want more punch, the remix with Nelly adds a rap verse. Clean.</li>
+            <li><strong>“Choosin' Texas” — Ella Langley.</strong> New for 2027 and the song of the year: No. 1 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">2026 year-end Hot 100</a>. Aaron Judge debuted it as his walk-up at Yankee Stadium in May 2026 (<a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">The Big Lead</a>). More swagger than speed, and everyone in the stands knows it. Clean.</li>
+            <li><strong>“Hell At Night” — BigXthaPlug &amp; Ella Langley.</strong> New for 2027: a country-rap crossover that hit No. 4 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-rap-songs/" target="_blank" rel="noopener">2026 year-end Hot Rap Songs</a>. Matt Olson walked up to it in Atlanta (<a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/braves/ballpark/music" target="_blank" rel="noopener">Braves walk-up list</a>). Apple lists it as not explicit, but “Hell” is in the title, so keep it for older players.</li>
+            <li><strong>“Loud and Heavy” — Cody Jinks.</strong> Slow, heavy and menacing. It tied as the most-used MLB walk-up at the start of the 2026 season (<a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">Can't Get Much Higher</a>). Clean.</li>
+            <li><strong>“White Horse” — Chris Stapleton.</strong> A blistering guitar riff. It was the top country pick across published 2025 team walk-up lists (<a href="https://savingcountrymusic.com/chris-stapleton-johnny-cash-luke-combs-lead-2025-mlb-walk-up-songs/" target="_blank" rel="noopener">Saving Country Music</a>). Clean.</li>
+            <li><strong>“Last Night” — Morgan Wallen</strong> (explicit — clean edit available). Instantly recognizable and a big singalong.</li>
+            <li><strong>“Cruise” — Florida Georgia Line.</strong> A feel-good stomper. If you want more punch, the remix with Nelly adds a rap verse. Clean.</li>
         </ol>
 
         <h2>Top hype Latin and reggaeton walk-up songs</h2>
         <p>Latin music made up 19.2% of MLB walk-out songs at the start of the 2026 season, more than double its share of U.S. streams, and Bad Bunny was the most-used artist (<a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">Can't Get Much Higher</a>). The dembow rhythm and call-and-response hooks are made for a crowd.</p>
         <ol start="33">
-            <li><strong>"DtMF" — Bad Bunny</strong> (explicit). New for 2027: No. 1 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-latin-songs/" target="_blank" rel="noopener">2026 year-end Hot Latin Songs</a> and the closing song of his Super Bowl LX halftime show (<a href="https://www.thewrap.com/media-platforms/tv/bad-bunny-super-bowl-halftime-show-songs-setlist/" target="_blank" rel="noopener">TheWrap</a>). The singalong chorus is the moment to start on.</li>
-            <li><strong>"Tití Me Preguntó" — Bad Bunny</strong> (explicit). One of the most-used MLB walk-ups of 2023: Freddie Freeman and Ronald Acuña Jr. both used it (<a href="https://www.si.com/mlb/2023/02/04/freddie-freeman-dodgers-son-picks-walk-up-song-bad-bunny" target="_blank" rel="noopener">SI</a>).</li>
-            <li><strong>"PA QUE LO BAILES (BÁILALO ROCKY)" — Lomiiel.</strong> New for 2027: a fast dembow hit. The Marlins' Ronny Henriquez walked up to it in 2026 (<a href="https://www.mlb.com/entertainment/walk-up/mia" target="_blank" rel="noopener">MLB.com</a>). Apple lists it as not explicit.</li>
-            <li><strong>"Mi Gente" — J Balvin &amp; Willy William.</strong> The looping vocal hook and the "Mi gente" chant. Clean.</li>
-            <li><strong>"Gasolina" — Daddy Yankee.</strong> The original. The ad-lib at the very top is its own hype moment.</li>
-            <li><strong>"Vivir Mi Vida" — Marc Anthony.</strong> A big, joyful salsa build. More celebration than menace, but the crowd will move. Clean.</li>
+            <li><strong>“DtMF” — Bad Bunny</strong> (explicit). New for 2027: No. 1 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-latin-songs/" target="_blank" rel="noopener">2026 year-end Hot Latin Songs</a> and the closing song of his Super Bowl LX halftime show (<a href="https://www.thewrap.com/media-platforms/tv/bad-bunny-super-bowl-halftime-show-songs-setlist/" target="_blank" rel="noopener">TheWrap</a>). The singalong chorus is the moment to start on.</li>
+            <li><strong>“Tití Me Preguntó” — Bad Bunny</strong> (explicit). One of the most-used MLB walk-ups of 2023: Freddie Freeman and Ronald Acuña Jr. both used it (<a href="https://www.si.com/mlb/2023/02/04/freddie-freeman-dodgers-son-picks-walk-up-song-bad-bunny" target="_blank" rel="noopener">SI</a>).</li>
+            <li><strong>“PA QUE LO BAILES (BÁILALO ROCKY)” — Lomiiel.</strong> New for 2027: a fast dembow hit. The Marlins' Ronny Henriquez walked up to it in 2026 (<a href="https://www.mlb.com/entertainment/walk-up/mia" target="_blank" rel="noopener">MLB.com</a>). Apple lists it as not explicit.</li>
+            <li><strong>“Mi Gente” — J Balvin &amp; Willy William.</strong> The looping vocal hook and the “Mi gente” chant. Clean.</li>
+            <li><strong>“Gasolina” — Daddy Yankee.</strong> The original. The ad-lib at the very top is its own hype moment.</li>
+            <li><strong>“Vivir Mi Vida” — Marc Anthony.</strong> A big, joyful salsa build. More celebration than menace, but the crowd will move. Clean.</li>
         </ol>
 
         <div class="cta-box">
@@ -190,23 +164,23 @@
         <h2>Hype walk-up songs for closers (pitcher walk-out)</h2>
         <p>A closer's entrance song plays while the pitcher comes in from the bullpen with the game on the line. These songs trade speed for menace, and a long walk gives a slow build time to land.</p>
         <ol start="39">
-            <li><strong>"Hells Bells" — AC/DC.</strong> The song opens with tolling bells. Trevor Hoffman entered to it in San Diego from 1998 on (<a href="https://www.mlb.com/stories/trevor-hoffman-career-timeline" target="_blank" rel="noopener">MLB.com</a>). The closer standard. Clean.</li>
-            <li><strong>"Enter Sandman" — Metallica.</strong> Mariano Rivera's entrance from 1999 until he retired in 2013, though Yankees staff picked it, not Rivera (<a href="https://www.mlb.com/news/mariano-rivera-synonymous-with-enter-sandman-c303010648" target="_blank" rel="noopener">MLB.com</a>). The clean guitar intro into the drums is still the best closer build there is.</li>
-            <li><strong>"Narco" — Blasterjaxx &amp; Timmy Trumpet.</strong> New to this list: the trumpet riff behind closer Edwin Díaz's entrance (<a href="https://www.mlb.com/entertainment/walk-up/lad" target="_blank" rel="noopener">MLB.com</a>). Mostly trumpet, with a short vocal sample.</li>
-            <li><strong>"Wild Thing" — X.</strong> Ricky Vaughn's entrance song in <em>Major League</em> (<a href="https://www.avclub.com/is-major-leagues-rick-vaughn-punk-we-asked-riot-fest-b-1818781819" target="_blank" rel="noopener">The A.V. Club</a>). Every baseball fan gets the joke. Clean.</li>
-            <li><strong>"God's Gonna Cut You Down" — Johnny Cash.</strong> A slow, stomping warning. Menace without a single loud guitar. Clean.</li>
-            <li><strong>"For Whom the Bell Tolls" — Metallica.</strong> The bell, then the slow build into the riff. Made for a long walk to the mound. Clean.</li>
-            <li><strong>"O Fortuna" — Carl Orff (<em>Carmina Burana</em>).</strong> The classical hype song. Pure choral drama for the closer who wants the whole park holding its breath.</li>
+            <li><strong>“Hells Bells” — AC/DC.</strong> The song opens with tolling bells. Trevor Hoffman entered to it in San Diego from 1998 on (<a href="https://www.mlb.com/stories/trevor-hoffman-career-timeline" target="_blank" rel="noopener">MLB.com</a>). The closer standard. Clean.</li>
+            <li><strong>“Enter Sandman” — Metallica.</strong> Mariano Rivera's entrance from 1999 until he retired in 2013, though Yankees staff picked it, not Rivera (<a href="https://www.mlb.com/news/mariano-rivera-synonymous-with-enter-sandman-c303010648" target="_blank" rel="noopener">MLB.com</a>). The clean guitar intro into the drums is still the best closer build there is.</li>
+            <li><strong>“Narco” — Blasterjaxx &amp; Timmy Trumpet.</strong> New to this list: the trumpet riff behind closer Edwin Díaz's entrance (<a href="https://www.mlb.com/entertainment/walk-up/lad" target="_blank" rel="noopener">MLB.com</a>). Mostly trumpet, with a short vocal sample.</li>
+            <li><strong>“Wild Thing” — X.</strong> Ricky Vaughn's entrance song in <em>Major League</em> (<a href="https://www.avclub.com/is-major-leagues-rick-vaughn-punk-we-asked-riot-fest-b-1818781819" target="_blank" rel="noopener">The A.V. Club</a>). Every baseball fan gets the joke. Clean.</li>
+            <li><strong>“God's Gonna Cut You Down” — Johnny Cash.</strong> A slow, stomping warning. Menace without a single loud guitar. Clean.</li>
+            <li><strong>“For Whom the Bell Tolls” — Metallica.</strong> The bell, then the slow build into the riff. Made for a long walk to the mound. Clean.</li>
+            <li><strong>“O Fortuna” — Carl Orff (<em>Carmina Burana</em>).</strong> The classical hype song. Pure choral drama for the closer who wants the whole park holding its breath.</li>
         </ol>
 
         <h2>Hype walk-up songs for youth baseball</h2>
-        <p>If you coach Little League or youth softball, most of the hip-hop above is off the table. Every song below is clean in its original release, and we read the full lyrics: no swearing (not even "hell"), nothing about sex, drugs or alcohol, and no gun or bullet imagery, even as a metaphor. That's why "Believer," "Thunder" and "Centuries" sit in the rock list instead. From the lists above, "Crazy Train," "Levels," "Sandstorm" and "Don't You Worry Child" also pass that check.</p>
+        <p>If you coach Little League or youth softball, most of the hip-hop above is off the table. Every song below is clean in its original release, and we read the full lyrics: no swearing (not even “hell”), nothing about sex, drugs or alcohol, and no gun or bullet imagery, even as a metaphor. That's why “Believer,” “Thunder” and “Centuries” sit in the rock list instead. From the lists above, “Crazy Train,” “Levels,” “Sandstorm” and “Don't You Worry Child” also pass that check.</p>
         <ol start="46">
-            <li><strong>"Eye of the Tiger" — Survivor.</strong> The original hype song.</li>
-            <li><strong>"We Will Rock You" — Queen.</strong> Stomp, stomp, clap. The crowd does the work for you.</li>
-            <li><strong>"Golden" — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> New for 2027 and the song your players already know: No. 6 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">2026 year-end Hot 100</a>, and MLB ran <em>KPop Demon Hunters</em> theme nights in 2026 (<a href="https://www.netflix.com/tudum/articles/kpop-demon-hunters-mlb" target="_blank" rel="noopener">Netflix</a>). Start at the big chorus.</li>
-            <li><strong>"UP!" — Forrest Frank &amp; Connor Price.</strong> New for 2027: bouncy, upbeat Christian hip-hop with a title that says it all. A great lead-off pick.</li>
-            <li><strong>"Dai Dai" — Shakira &amp; Burna Boy.</strong> New for 2027: the official 2026 FIFA World Cup anthem (<a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">FOX Sports</a>). The title means "come on, go, go."</li>
+            <li><strong>“Eye of the Tiger” — Survivor.</strong> The original hype song.</li>
+            <li><strong>“We Will Rock You” — Queen.</strong> Stomp, stomp, clap. The crowd does the work for you.</li>
+            <li><strong>“Golden” — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> New for 2027 and the song your players already know: No. 6 on Billboard's <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">2026 year-end Hot 100</a>, and MLB ran <em>KPop Demon Hunters</em> theme nights in 2026 (<a href="https://www.netflix.com/tudum/articles/kpop-demon-hunters-mlb" target="_blank" rel="noopener">Netflix</a>). Start at the big chorus.</li>
+            <li><strong>“UP!” — Forrest Frank &amp; Connor Price.</strong> New for 2027: bouncy, upbeat Christian hip-hop with a title that says it all. A great lead-off pick.</li>
+            <li><strong>“Dai Dai” — Shakira &amp; Burna Boy.</strong> New for 2027: the official 2026 FIFA World Cup anthem (<a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">FOX Sports</a>). The title means “come on, go, go.”</li>
         </ol>
         <p>For more youth-specific picks, see our <a href="/blog/youth-baseball-walk-up-songs.html">60 Best Walk-Up Songs for Little League &amp; Youth Baseball</a> guide.</p>
 
@@ -214,7 +188,7 @@
         <p>A hype song is wasted if its best part plays while the batter is still adjusting their gloves, or after the music has already faded. The fix is simple: don't play the song from the top.</p>
 
         <h3>Start at the hook, not at 0:00</h3>
-        <p>Listen through once and note where the energy peaks: the beat drop, the riff, the first shout of the chorus. That's your start point. For songs with a slow intro ("Lose Yourself," "HUMBLE.," "Bulls on Parade," "Titanium"), this is the difference between a hype walk-up and a quiet one. If the peak comes fast, start a beat or two before it so it hits as the batter settles in.</p>
+        <p>Listen through once and note where the energy peaks: the beat drop, the riff, the first shout of the chorus. That's your start point. For songs with a slow intro (“Lose Yourself,” “HUMBLE.,” “Bulls on Parade,” “Titanium”), this is the difference between a hype walk-up and a quiet one. If the peak comes fast, start a beat or two before it so it hits as the batter settles in.</p>
 
         <h3>How to set the start point in OnDeckDJ</h3>
         <p>OnDeckDJ lets you scrub to any second of any song and set that as the walk-up start point. Pick the moment where the energy peaks (usually the chorus or the drop) and start there, or just before it. The batter walks, the announcer calls the name, and the hook lands as they step in.</p>
@@ -222,7 +196,7 @@
         <h3>The announcer overlay</h3>
         <p>OnDeckDJ also plays an AI announcer voice saying the batter's name and number over the start of the song. It automatically ducks the music during the announcement, then brings it back up for the hook. That announcement-into-hook moment is what makes it feel like a real ballpark intro instead of a song playing in the background.</p>
 
-        <h2>Why most "hype" walk-up song lists miss</h2>
+        <h2>Why most “hype” walk-up song lists miss</h2>
         <p>Most lists are just popular songs the writer likes. Plenty of great songs take a long time to get going, and the lists never tell you where the good part is or which songs are explicit. This guide picks songs with a real peak, notes the explicit ones, and tells you where to start.</p>
         <p>The other thing most lists miss: a walk-up is two pieces of audio, the announcer and the song. The announcement takes a few seconds before the music comes back up, so the song needs to be at its best the moment it returns. Starting at the hook takes care of that.</p>
 
@@ -239,8 +213,20 @@
     </article>
 
     <footer>
-        <p>© 2026 OnDeckDJ · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy-policy.html">Privacy</a></p>
-    </footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/#features">Features</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <a href="/guides/">Guides</a>
+    <a href="/leagues.html">Leagues</a>
+    <a href="/about.html">About</a>
+    <a href="/privacy-policy.html">Privacy</a>
+    <a href="/support.html">Support</a>
+    <a href="mailto:support@ondeckdj.app">Contact</a>
+  </div>
+  <p>© 2026 OnDeckDJ. All rights reserved.</p>
+</footer>
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

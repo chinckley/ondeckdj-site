@@ -53,64 +53,33 @@
     }
     </script>
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0a1628; color: #f5f5f7; line-height: 1.7; }
-        a { color: #6ab8ff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .topnav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: rgba(10,22,40,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 10; }
-        .topnav-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #fff; font-size: 1.1rem; }
-        .topnav-icon { width: 28px; height: 28px; border-radius: 6px; }
-        .topnav a { color: #fff; }
-        .topnav-right { display: flex; align-items: center; gap: 18px; }
-        .topnav-link { color: rgba(255,255,255,0.7) !important; font-size: 0.875rem; font-weight: 500; transition: color 0.15s; }
-        .topnav-link:hover { color: #fff !important; text-decoration: none !important; }
-        .topnav-cta { background: #0071e3; color: #fff !important; padding: 8px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; }
-        .topnav-cta:hover { background: #0077ed; text-decoration: none !important; }
-        article { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
-        .article-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
-        .article-meta { font-size: 0.875rem; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
-        h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 16px; color: #fff; }
-        .lede { font-size: 1.125rem; color: rgba(255,255,255,0.75); }
-        h2 { font-size: 1.625rem; font-weight: 700; margin: 48px 0 16px; color: #fff; letter-spacing: -0.01em; }
-        h3 { font-size: 1.125rem; font-weight: 600; margin: 24px 0 8px; color: #fff; }
-        p { margin-bottom: 18px; color: rgba(255,255,255,0.85); }
-        ol, ul { margin: 0 0 24px 24px; }
-        li { margin-bottom: 10px; color: rgba(255,255,255,0.85); }
-        li strong { color: #fff; }
-        .cta-box { background: linear-gradient(135deg, rgba(0,113,227,0.15), rgba(45,24,16,0.4)); border: 1px solid rgba(106,184,255,0.25); border-radius: 14px; padding: 24px; margin: 32px 0; text-align: center; }
-        .cta-box h3 { margin-top: 0; font-size: 1.125rem; }
-        .cta-box p { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-        .cta-box a { display: inline-block; background: #0071e3; color: #fff !important; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none !important; }
-        .cta-box a:hover { background: #0077ed; }
-        .toc { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 20px 24px; margin: 24px 0 40px; }
-        .toc-title { font-weight: 600; font-size: 0.95rem; margin-bottom: 12px; color: rgba(255,255,255,0.95); }
-        .toc ol { margin-left: 20px; margin-bottom: 0; }
-        .toc li { margin-bottom: 6px; font-size: 0.9rem; }
-        footer { border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 24px; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.875rem; }
-        @media (max-width: 600px) { h1 { font-size: 1.75rem; } h2 { font-size: 1.375rem; } article { padding: 24px 20px 60px; } }
-            /* Visual polish (2026-12) */
-        h2, h3 { line-height: 1.3; }
-        .topnav-link, .topnav-cta { white-space: nowrap; }
-        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
-        @media (max-width: 480px) { .topnav { padding: 14px 16px; } .topnav-right { gap: 14px; } .topnav-link[href="/es/"] { display: none; } }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=20261204">
 </head>
 <body>
-    <nav class="topnav">
-        <a href="/es/" class="topnav-brand"><img src="/app-icon.png" alt="OnDeckDJ ícono" class="topnav-icon">OnDeckDJ</a>
-        <div class="topnav-right">
-            <a href="/blog/100-best-baseball-walk-up-songs-2026.html" class="topnav-link">English ↗</a>
-            <a href="/es/" class="topnav-link">← Inicio</a>
-            <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=es-blog-100" class="topnav-cta">Descargar</a>
-        </div>
-    </nav>
+    <nav class="nav">
+  <div class="nav-inner">
+    <a href="/es/" class="brand">
+      <img src="/app-icon.png" alt="OnDeckDJ logo">
+      OnDeckDJ
+    </a>
+    <div class="nav-links">
+      <a href="/es/#features">Funciones</a>
+      <a href="/es/#how-it-works">Cómo funciona</a>
+      <a href="/es/#pricing">Precio</a>
+      <a href="/blog/100-best-baseball-walk-up-songs-2026.html" class="lang-switch">English ↗</a>
+      <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=es-blog-100" class="nav-cta">Descargar</a>
+    </div>
+  </div>
+</nav>
 
     <article>
         <header class="article-header">
             <div class="article-meta">Actualizado en diciembre de 2026 · 10 min de lectura</div>
             <h1>100 Mejores Canciones de Entrada para Béisbol 2027 (Por Posición y Vibra)</h1>
-            <p class="lede">Una guía para entrenadores con 100 canciones de entrada para la temporada 2027, organizadas por categoría para que puedas combinar la energía correcta con cada bateador. Nuevo este año: los éxitos de 2026 que de verdad llegaron al plato, desde "Choosin' Texas" de Ella Langley hasta "DtMF" de Bad Bunny. Las canciones explícitas están marcadas, y la sección familiar es limpia de principio a fin.</p>
+            <p class="lede">Una guía para entrenadores con 100 canciones de entrada para la temporada 2027, organizadas por categoría para que puedas combinar la energía correcta con cada bateador. Nuevo este año: los éxitos de 2026 que de verdad llegaron al plato, desde “Choosin' Texas” de Ella Langley hasta “DtMF” de Bad Bunny. Las canciones explícitas están marcadas, y la sección familiar es limpia de principio a fin.</p>
         </header>
 
         <div class="toc">
@@ -137,81 +106,81 @@
         <h2 id="hip-hop">Hip-hop y canciones modernas de hype</h2>
         <p>En el último conteo completo por género de las listas de entrada de MLB, <a href="https://www.baseballprospectus.com/?p=28699" target="_blank" rel="noopener">Baseball Prospectus encontró</a> que el hip-hop era cerca del 36% de las elecciones, más que cualquier otro género. La canción de hip-hop correcta transmite confianza desde el momento en que sales del dugout. La mayoría son explícitas, así que revisa la etiqueta antes de un juego juvenil.</p>
         <ol>
-            <li><strong>"Sicko Mode" — Travis Scott</strong> <em>(explícita)</em>. Los cambios de beat te dan varios buenos lugares para poner el punto de inicio.</li>
-            <li><strong>"God's Plan" — Drake</strong> <em>(explícita — hay versión limpia)</em>. Relajada y reconocible al instante.</li>
-            <li><strong>"Dreams and Nightmares" — Meek Mill</strong> <em>(explícita)</em>. Un intro tranquilo que explota. Empiézala en el cambio.</li>
-            <li><strong>"Mo Bamba" — Sheck Wes</strong> <em>(explícita)</em>. <a href="https://en.wikipedia.org/wiki/Mo_Bamba_(song)" target="_blank" rel="noopener">Infaltable en estadios de futbol americano universitario</a>, hecha para un público que grita junto.</li>
-            <li><strong>"Started From the Bottom" — Drake</strong> <em>(explícita)</em>. Himno del esfuerzo para el jugador que se ganó el lugar.</li>
-            <li><strong>"Lose Yourself" — Eminem</strong> <em>(explícita — hay versión limpia)</em>. Energía de underdog. La apertura construye despacio, así que empiézala cerca del "Look, if you had one shot" hablado (alrededor de 0:34) o del primer verso (alrededor de 0:53).</li>
-            <li><strong>"Power" — Kanye West</strong> <em>(explícita)</em>. Abre con un canto y palmadas que te anuncian.</li>
-            <li><strong>"Industry Baby" — Lil Nas X y Jack Harlow</strong> <em>(explícita)</em>. Los metales pegan de inmediato. Excelente para una ventana corta.</li>
-            <li><strong>"Bring Em Out" — T.I.</strong> <em>(explícita)</em>. Construida sobre un sample vocal de Jay-Z. El gancho "Bring 'em out" hace el anuncio por ti.</li>
-            <li><strong>"Shabang" — Drake</strong> <em>(explícita — hay versión limpia)</em>. Número 3 en la lista de fin de año <a href="https://www.billboard.com/charts/year-end/2026/hot-rap-songs/" target="_blank" rel="noopener">Hot Rap Songs 2026 de Billboard</a>.</li>
-            <li><strong>"Texas" — BigXthaPlug.</strong> Rebote pesado de Houston, en la <a href="https://www.mlb.com/entertainment/walk-up/laa" target="_blank" rel="noopener">lista de entradas 2026 de los Angels</a>. No está marcada como explícita, pero escúchala antes de un juego juvenil.</li>
-            <li><strong>"Young Forever" — Jay-Z feat. Mr Hudson.</strong> Una de las canciones de entrada más usadas en MLB al inicio de 2026: la tenían tres jugadores, según un <a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">conteo de las listas de todos los equipos</a>.</li>
-            <li><strong>"tv off" — Kendrick Lamar feat. Lefty Gunplay</strong> <em>(explícita — hay versión limpia)</em>. Un niño de 3 años caminando al plato de Little League con esta canción <a href="https://www.goodmorningamerica.com/family/story/3-year-steals-show-viral-walk-song-strut-132092682" target="_blank" rel="noopener">se hizo viral en abril de 2026</a>. Usa la versión limpia.</li>
+            <li><strong>“Sicko Mode” — Travis Scott</strong> <em>(explícita)</em>. Los cambios de beat te dan varios buenos lugares para poner el punto de inicio.</li>
+            <li><strong>“God's Plan” — Drake</strong> <em>(explícita — hay versión limpia)</em>. Relajada y reconocible al instante.</li>
+            <li><strong>“Dreams and Nightmares” — Meek Mill</strong> <em>(explícita)</em>. Un intro tranquilo que explota. Empiézala en el cambio.</li>
+            <li><strong>“Mo Bamba” — Sheck Wes</strong> <em>(explícita)</em>. <a href="https://en.wikipedia.org/wiki/Mo_Bamba_(song)" target="_blank" rel="noopener">Infaltable en estadios de futbol americano universitario</a>, hecha para un público que grita junto.</li>
+            <li><strong>“Started From the Bottom” — Drake</strong> <em>(explícita)</em>. Himno del esfuerzo para el jugador que se ganó el lugar.</li>
+            <li><strong>“Lose Yourself” — Eminem</strong> <em>(explícita — hay versión limpia)</em>. Energía de underdog. La apertura construye despacio, así que empiézala cerca del “Look, if you had one shot” hablado (alrededor de 0:34) o del primer verso (alrededor de 0:53).</li>
+            <li><strong>“Power” — Kanye West</strong> <em>(explícita)</em>. Abre con un canto y palmadas que te anuncian.</li>
+            <li><strong>“Industry Baby” — Lil Nas X y Jack Harlow</strong> <em>(explícita)</em>. Los metales pegan de inmediato. Excelente para una ventana corta.</li>
+            <li><strong>“Bring Em Out” — T.I.</strong> <em>(explícita)</em>. Construida sobre un sample vocal de Jay-Z. El gancho “Bring 'em out” hace el anuncio por ti.</li>
+            <li><strong>“Shabang” — Drake</strong> <em>(explícita — hay versión limpia)</em>. Número 3 en la lista de fin de año <a href="https://www.billboard.com/charts/year-end/2026/hot-rap-songs/" target="_blank" rel="noopener">Hot Rap Songs 2026 de Billboard</a>.</li>
+            <li><strong>“Texas” — BigXthaPlug.</strong> Rebote pesado de Houston, en la <a href="https://www.mlb.com/entertainment/walk-up/laa" target="_blank" rel="noopener">lista de entradas 2026 de los Angels</a>. No está marcada como explícita, pero escúchala antes de un juego juvenil.</li>
+            <li><strong>“Young Forever” — Jay-Z feat. Mr Hudson.</strong> Una de las canciones de entrada más usadas en MLB al inicio de 2026: la tenían tres jugadores, según un <a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">conteo de las listas de todos los equipos</a>.</li>
+            <li><strong>“tv off” — Kendrick Lamar feat. Lefty Gunplay</strong> <em>(explícita — hay versión limpia)</em>. Un niño de 3 años caminando al plato de Little League con esta canción <a href="https://www.goodmorningamerica.com/family/story/3-year-steals-show-viral-walk-song-strut-132092682" target="_blank" rel="noopener">se hizo viral en abril de 2026</a>. Usa la versión limpia.</li>
         </ol>
 
         <h2 id="country">Canciones country</h2>
-        <p>Las canciones de entrada más usadas en MLB muchas veces son country. Al inicio de 2026, "God's Country" de Blake Shelton y "Loud and Heavy" de Cody Jinks <a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">empataron en el primer lugar</a>. Y 2026 fue el año de Ella Langley.</p>
+        <p>Las canciones de entrada más usadas en MLB muchas veces son country. Al inicio de 2026, “God's Country” de Blake Shelton y “Loud and Heavy” de Cody Jinks <a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">empataron en el primer lugar</a>. Y 2026 fue el año de Ella Langley.</p>
         <ol start="14">
-            <li><strong>"Choosin' Texas" — Ella Langley.</strong> La canción número 1 del <a href="https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-year-end-2026/" target="_blank" rel="noopener">Hot 100 de fin de año 2026 de Billboard</a>. Aaron Judge <a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">la estrenó como su canción de entrada</a> en Yankee Stadium en mayo, y Kazuma Okamoto de los Blue Jays <a href="https://www.mlb.com/bluejays/news/kazuma-okamoto-changes-walk-up-song-to-country-music-hit" target="_blank" rel="noopener">también se cambió a ella</a>.</li>
-            <li><strong>"Be Her" — Ella Langley.</strong> Su siguiente éxito, número 9 en el <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Hot 100 de fin de año 2026 de Billboard</a>.</li>
-            <li><strong>"Hell At Night" — BigXthaPlug y Ella Langley.</strong> Crossover de country-rap y la canción de entrada 2026 de Matt Olson con los <a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/braves/ballpark/music" target="_blank" rel="noopener">Braves</a>. No está marcada como explícita, pero "Hell" (infierno) está en el título, así que sáltala con equipos de niños más chicos.</li>
-            <li><strong>"White Horse" — Chris Stapleton.</strong> La elección country número uno en los <a href="https://savingcountrymusic.com/chris-stapleton-johnny-cash-luke-combs-lead-2025-mlb-walk-up-songs/" target="_blank" rel="noopener">conteos de 2025 de las listas de entrada de MLB</a>. Un riff que se cocina a fuego lento con una gran recompensa.</li>
-            <li><strong>"Loud and Heavy" — Cody Jinks.</strong> Empatada como la canción de entrada más usada de MLB al inicio de 2026. Oscura, pesada y sin prisa.</li>
-            <li><strong>"God's Country" — Blake Shelton.</strong> La otra co-líder al inicio de 2026. Atronadora y grande.</li>
-            <li><strong>"What I Want" — Morgan Wallen y Tate McRae.</strong> Un dueto de 2025 de uno de los artistas que más eligen los jugadores de MLB.</li>
-            <li><strong>"Turn This Truck Around" — Jordan Davis.</strong> En la lista de fin de año <a href="https://www.billboard.com/charts/year-end/2026/hot-country-songs/" target="_blank" rel="noopener">Hot Country Songs 2026 de Billboard</a>. Entrada fácil y animada.</li>
-            <li><strong>"Last Night" — Morgan Wallen</strong> <em>(explícita — hay versión limpia)</em>. Grande, a tempo medio, para cantar todos juntos.</li>
-            <li><strong>"Country Boy" — Aaron Lewis.</strong> Country con filo. Favorita de cátchers e infielders de esquina.</li>
-            <li><strong>"Dirt Road Anthem" — Jason Aldean.</strong> Tempo constante, energía de pueblo.</li>
-            <li><strong>"Chicken Fried" — Zac Brown Band.</strong> El coro solo hace cantar a los papás.</li>
-            <li><strong>"Cruise" — Florida Georgia Line.</strong> Entrada relajada con vibra de verano.</li>
-            <li><strong>"Wagon Wheel" — Darius Rucker.</strong> Amigable con el público, fácil para acompañar con palmas.</li>
-            <li><strong>"Take Me Home, Country Roads" — John Denver.</strong> Favorita de West Virginia. Chase DeLauter, novato de los Guardians, <a href="https://www.si.com/mlb/guardians/onsi/chase-delauter-hopes-fans-continue-to-sing-remixed-version-of-country-roads-01kpsfy3fp3s" target="_blank" rel="noopener">caminó al plato con ella en la postemporada de 2025</a>. (La de Paul Skenes es otra canción: <a href="https://www.mlb.com/news/paul-skenes-and-braxton-ashcraft-show-their-lighter-sides-at-mlb-all-star-game" target="_blank" rel="noopener">"Cue Country Roads"</a> de Charles Wesley Godwin.)</li>
+            <li><strong>“Choosin' Texas” — Ella Langley.</strong> La canción número 1 del <a href="https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-year-end-2026/" target="_blank" rel="noopener">Hot 100 de fin de año 2026 de Billboard</a>. Aaron Judge <a href="https://www.thebiglead.com/aaron-judge-debuts-unexpected-new-walk-up-song-at-yankee-stadium/" target="_blank" rel="noopener">la estrenó como su canción de entrada</a> en Yankee Stadium en mayo, y Kazuma Okamoto de los Blue Jays <a href="https://www.mlb.com/bluejays/news/kazuma-okamoto-changes-walk-up-song-to-country-music-hit" target="_blank" rel="noopener">también se cambió a ella</a>.</li>
+            <li><strong>“Be Her” — Ella Langley.</strong> Su siguiente éxito, número 9 en el <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Hot 100 de fin de año 2026 de Billboard</a>.</li>
+            <li><strong>“Hell At Night” — BigXthaPlug y Ella Langley.</strong> Crossover de country-rap y la canción de entrada 2026 de Matt Olson con los <a href="https://web.archive.org/web/20260719115130/https://www.mlb.com/braves/ballpark/music" target="_blank" rel="noopener">Braves</a>. No está marcada como explícita, pero “Hell” (infierno) está en el título, así que sáltala con equipos de niños más chicos.</li>
+            <li><strong>“White Horse” — Chris Stapleton.</strong> La elección country número uno en los <a href="https://savingcountrymusic.com/chris-stapleton-johnny-cash-luke-combs-lead-2025-mlb-walk-up-songs/" target="_blank" rel="noopener">conteos de 2025 de las listas de entrada de MLB</a>. Un riff que se cocina a fuego lento con una gran recompensa.</li>
+            <li><strong>“Loud and Heavy” — Cody Jinks.</strong> Empatada como la canción de entrada más usada de MLB al inicio de 2026. Oscura, pesada y sin prisa.</li>
+            <li><strong>“God's Country” — Blake Shelton.</strong> La otra co-líder al inicio de 2026. Atronadora y grande.</li>
+            <li><strong>“What I Want” — Morgan Wallen y Tate McRae.</strong> Un dueto de 2025 de uno de los artistas que más eligen los jugadores de MLB.</li>
+            <li><strong>“Turn This Truck Around” — Jordan Davis.</strong> En la lista de fin de año <a href="https://www.billboard.com/charts/year-end/2026/hot-country-songs/" target="_blank" rel="noopener">Hot Country Songs 2026 de Billboard</a>. Entrada fácil y animada.</li>
+            <li><strong>“Last Night” — Morgan Wallen</strong> <em>(explícita — hay versión limpia)</em>. Grande, a tempo medio, para cantar todos juntos.</li>
+            <li><strong>“Country Boy” — Aaron Lewis.</strong> Country con filo. Favorita de cátchers e infielders de esquina.</li>
+            <li><strong>“Dirt Road Anthem” — Jason Aldean.</strong> Tempo constante, energía de pueblo.</li>
+            <li><strong>“Chicken Fried” — Zac Brown Band.</strong> El coro solo hace cantar a los papás.</li>
+            <li><strong>“Cruise” — Florida Georgia Line.</strong> Entrada relajada con vibra de verano.</li>
+            <li><strong>“Wagon Wheel” — Darius Rucker.</strong> Amigable con el público, fácil para acompañar con palmas.</li>
+            <li><strong>“Take Me Home, Country Roads” — John Denver.</strong> Favorita de West Virginia. Chase DeLauter, novato de los Guardians, <a href="https://www.si.com/mlb/guardians/onsi/chase-delauter-hopes-fans-continue-to-sing-remixed-version-of-country-roads-01kpsfy3fp3s" target="_blank" rel="noopener">caminó al plato con ella en la postemporada de 2025</a>. (La de Paul Skenes es otra canción: <a href="https://www.mlb.com/news/paul-skenes-and-braxton-ashcraft-show-their-lighter-sides-at-mlb-all-star-game" target="_blank" rel="noopener">“Cue Country Roads”</a> de Charles Wesley Godwin.)</li>
         </ol>
 
         <h2 id="rock">Himnos de rock y metal</h2>
         <p>De la vieja escuela pero siempre vigentes. La mayoría son limpias, lo que hace del rock el género más fácil de tomar prestado para un juego juvenil.</p>
         <ol start="29">
-            <li><strong>"Welcome to the Jungle" — Guns N' Roses.</strong> Sigue en la rotación de MLB: el relevista de los Yankees Jonathan Loáisiga la tenía en la <a href="https://web.archive.org/web/20260720022052/https://www.mlb.com/yankees/ballpark/music" target="_blank" rel="noopener">lista 2026 del equipo</a>. La guitarra arranca desde el primer segundo.</li>
-            <li><strong>"Thunderstruck" — AC/DC.</strong> El intro solo es una máquina de hype.</li>
-            <li><strong>"Back in Black" — AC/DC.</strong> Imprescindible para bateadores de poder.</li>
-            <li><strong>"Kickstart My Heart" — Mötley Crüe.</strong> Pura velocidad y actitud.</li>
-            <li><strong>"Stranglehold" — Ted Nugent.</strong> Un riff monstruoso detrás de un intro largo. Pon el punto de inicio donde entra el riff.</li>
-            <li><strong>"Sandstorm" — Darude.</strong> Técnicamente EDM, pero se siente como energía de rock en cualquier nivel.</li>
-            <li><strong>"Bawitdaba" — Kid Rock</strong> <em>(explícita — hay versión limpia)</em>. Fuerte, rápida, inolvidable.</li>
-            <li><strong>"My Songs Know What You Did in the Dark (Light Em Up)" — Fall Out Boy.</strong> Rock de estadio moderno.</li>
-            <li><strong>"We Will Rock You" — Queen.</strong> Pon al público a hacer el pisotón-pisotón-palmada.</li>
-            <li><strong>"Centuries" — Fall Out Boy.</strong> Un coro del tamaño de un estadio.</li>
+            <li><strong>“Welcome to the Jungle” — Guns N' Roses.</strong> Sigue en la rotación de MLB: el relevista de los Yankees Jonathan Loáisiga la tenía en la <a href="https://web.archive.org/web/20260720022052/https://www.mlb.com/yankees/ballpark/music" target="_blank" rel="noopener">lista 2026 del equipo</a>. La guitarra arranca desde el primer segundo.</li>
+            <li><strong>“Thunderstruck” — AC/DC.</strong> El intro solo es una máquina de hype.</li>
+            <li><strong>“Back in Black” — AC/DC.</strong> Imprescindible para bateadores de poder.</li>
+            <li><strong>“Kickstart My Heart” — Mötley Crüe.</strong> Pura velocidad y actitud.</li>
+            <li><strong>“Stranglehold” — Ted Nugent.</strong> Un riff monstruoso detrás de un intro largo. Pon el punto de inicio donde entra el riff.</li>
+            <li><strong>“Sandstorm” — Darude.</strong> Técnicamente EDM, pero se siente como energía de rock en cualquier nivel.</li>
+            <li><strong>“Bawitdaba” — Kid Rock</strong> <em>(explícita — hay versión limpia)</em>. Fuerte, rápida, inolvidable.</li>
+            <li><strong>“My Songs Know What You Did in the Dark (Light Em Up)” — Fall Out Boy.</strong> Rock de estadio moderno.</li>
+            <li><strong>“We Will Rock You” — Queen.</strong> Pon al público a hacer el pisotón-pisotón-palmada.</li>
+            <li><strong>“Centuries” — Fall Out Boy.</strong> Un coro del tamaño de un estadio.</li>
         </ol>
 
         <h2 id="throwback">Clásicos de antaño</h2>
         <p>Canciones que conectan con los papás en las gradas. Pegan más en ligas de adultos y universitarias, y la mayoría son explícitas, así que revisa la etiqueta.</p>
         <ol start="39">
-            <li><strong>"Crazy in Love" — Beyoncé feat. Jay-Z</strong> <em>(explícita — hay versión limpia)</em>. La apertura de metales (un sample de los Chi-Lites) es inconfundible.</li>
-            <li><strong>"Jump Around" — House of Pain</strong> <em>(explícita — hay versión limpia)</em>. Una <a href="https://en.wikipedia.org/wiki/Jump_Around" target="_blank" rel="noopener">tradición de los Wisconsin Badgers</a> y favorita en todo Estados Unidos.</li>
-            <li><strong>"Hypnotize" — The Notorious B.I.G.</strong> <em>(explícita)</em>. El sample de apertura de "Rise" de Herb Alpert es oro.</li>
-            <li><strong>"In Da Club" — 50 Cent</strong> <em>(explícita)</em>. Sea cumpleaños o no, el bajo entra.</li>
-            <li><strong>"Hate It or Love It" — The Game feat. 50 Cent</strong> <em>(explícita)</em>. Gancho suave para cantar.</li>
-            <li><strong>"Shook Ones, Pt. II" — Mobb Deep</strong> <em>(explícita)</em>. Energía clásica de Nueva York.</li>
+            <li><strong>“Crazy in Love” — Beyoncé feat. Jay-Z</strong> <em>(explícita — hay versión limpia)</em>. La apertura de metales (un sample de los Chi-Lites) es inconfundible.</li>
+            <li><strong>“Jump Around” — House of Pain</strong> <em>(explícita — hay versión limpia)</em>. Una <a href="https://en.wikipedia.org/wiki/Jump_Around" target="_blank" rel="noopener">tradición de los Wisconsin Badgers</a> y favorita en todo Estados Unidos.</li>
+            <li><strong>“Hypnotize” — The Notorious B.I.G.</strong> <em>(explícita)</em>. El sample de apertura de “Rise” de Herb Alpert es oro.</li>
+            <li><strong>“In Da Club” — 50 Cent</strong> <em>(explícita)</em>. Sea cumpleaños o no, el bajo entra.</li>
+            <li><strong>“Hate It or Love It” — The Game feat. 50 Cent</strong> <em>(explícita)</em>. Gancho suave para cantar.</li>
+            <li><strong>“Shook Ones, Pt. II” — Mobb Deep</strong> <em>(explícita)</em>. Energía clásica de Nueva York.</li>
         </ol>
 
         <h2 id="latin">Latina y reggaetón</h2>
         <p>La música latina fue el 19.2% de las canciones de entrada de MLB al inicio de 2026, más del doble de su participación en el streaming de Estados Unidos, y Bad Bunny fue el artista más elegido: 10 jugadores, y ninguno repitió canción (<a href="https://www.cantgetmuchhigher.com/p/take-me-out-to-the-ballgame" target="_blank" rel="noopener">Can't Get Much Higher</a>). Si tienes jugadores hispanohablantes o quieres una vibra distinta, métete de lleno.</p>
         <ol start="45">
-            <li><strong>"DtMF" — Bad Bunny</strong> <em>(explícita)</em>. Número 1 en la lista de fin de año <a href="https://www.billboard.com/charts/year-end/2026/hot-latin-songs/" target="_blank" rel="noopener">Hot Latin Songs 2026 de Billboard</a>, y la canción con la que <a href="https://www.thewrap.com/media-platforms/tv/bad-bunny-super-bowl-halftime-show-songs-setlist/" target="_blank" rel="noopener">cerró su show de medio tiempo del Super Bowl LX</a>.</li>
-            <li><strong>"EoO" — Bad Bunny.</strong> Número 3 en la misma lista latina de fin de año. No pudimos confirmar si está marcada como explícita, así que escúchala primero.</li>
-            <li><strong>"Tití Me Preguntó" — Bad Bunny</strong> <em>(explícita)</em>. Una de las canciones de entrada más usadas de 2023: Freddie Freeman, Ronald Acuña Jr. y Ketel Marte <a href="https://www.si.com/mlb/2023/02/04/freddie-freeman-dodgers-son-picks-walk-up-song-bad-bunny" target="_blank" rel="noopener">caminaron al plato con ella</a>.</li>
-            <li><strong>"PA QUE LO BAILES (BÁILALO ROCKY)" — Lomiiel.</strong> El éxito de dembow que se volvió <a href="https://www.mlb.com/news/roki-sasaki-s-warmup-music-for-closer-role-in-2025-playoffs" target="_blank" rel="noopener">la canción de entrada de Roki Sasaki</a> en el camino al título de los Dodgers en 2025, y está en la <a href="https://www.mlb.com/entertainment/walk-up/mia" target="_blank" rel="noopener">lista 2026 de los Marlins</a>.</li>
-            <li><strong>"Despacito" — Luis Fonsi feat. Daddy Yankee.</strong> La apertura acústica de cuatro se reconoce al instante.</li>
-            <li><strong>"Gasolina" — Daddy Yankee.</strong> El himno nacional del reggaetón.</li>
-            <li><strong>"Mi Gente" — J Balvin y Willy William.</strong> Gancho amigable con el público.</li>
-            <li><strong>"La Tortura" — Shakira y Alejandro Sanz.</strong> Entrada más lenta y dramática.</li>
-            <li><strong>"Suavemente" — Elvis Crespo.</strong> Un merengue irresistible para prender la fiesta.</li>
-            <li><strong>"Bichota" — Karol G</strong> <em>(explícita)</em>. Poder y confianza. Gran opción para softbol.</li>
-            <li><strong>"Vivir Mi Vida" — Marc Anthony.</strong> Alegre, con metales, una celebración.</li>
+            <li><strong>“DtMF” — Bad Bunny</strong> <em>(explícita)</em>. Número 1 en la lista de fin de año <a href="https://www.billboard.com/charts/year-end/2026/hot-latin-songs/" target="_blank" rel="noopener">Hot Latin Songs 2026 de Billboard</a>, y la canción con la que <a href="https://www.thewrap.com/media-platforms/tv/bad-bunny-super-bowl-halftime-show-songs-setlist/" target="_blank" rel="noopener">cerró su show de medio tiempo del Super Bowl LX</a>.</li>
+            <li><strong>“EoO” — Bad Bunny.</strong> Número 3 en la misma lista latina de fin de año. No pudimos confirmar si está marcada como explícita, así que escúchala primero.</li>
+            <li><strong>“Tití Me Preguntó” — Bad Bunny</strong> <em>(explícita)</em>. Una de las canciones de entrada más usadas de 2023: Freddie Freeman, Ronald Acuña Jr. y Ketel Marte <a href="https://www.si.com/mlb/2023/02/04/freddie-freeman-dodgers-son-picks-walk-up-song-bad-bunny" target="_blank" rel="noopener">caminaron al plato con ella</a>.</li>
+            <li><strong>“PA QUE LO BAILES (BÁILALO ROCKY)” — Lomiiel.</strong> El éxito de dembow que se volvió <a href="https://www.mlb.com/news/roki-sasaki-s-warmup-music-for-closer-role-in-2025-playoffs" target="_blank" rel="noopener">la canción de entrada de Roki Sasaki</a> en el camino al título de los Dodgers en 2025, y está en la <a href="https://www.mlb.com/entertainment/walk-up/mia" target="_blank" rel="noopener">lista 2026 de los Marlins</a>.</li>
+            <li><strong>“Despacito” — Luis Fonsi feat. Daddy Yankee.</strong> La apertura acústica de cuatro se reconoce al instante.</li>
+            <li><strong>“Gasolina” — Daddy Yankee.</strong> El himno nacional del reggaetón.</li>
+            <li><strong>“Mi Gente” — J Balvin y Willy William.</strong> Gancho amigable con el público.</li>
+            <li><strong>“La Tortura” — Shakira y Alejandro Sanz.</strong> Entrada más lenta y dramática.</li>
+            <li><strong>“Suavemente” — Elvis Crespo.</strong> Un merengue irresistible para prender la fiesta.</li>
+            <li><strong>“Bichota” — Karol G</strong> <em>(explícita)</em>. Poder y confianza. Gran opción para softbol.</li>
+            <li><strong>“Vivir Mi Vida” — Marc Anthony.</strong> Alegre, con metales, una celebración.</li>
         </ol>
 
         <div class="cta-box">
@@ -223,72 +192,72 @@
         <h2 id="power">Canciones para bateadores de poder</h2>
         <p>Para el cuarto bate, el niño con el bat que suena distinto. Pesadas, sin prisa, intimidantes.</p>
         <ol start="56">
-            <li><strong>"God's Gonna Cut You Down" — Johnny Cash.</strong> Lenta, de pisotones y ominosa. Estuvo entre las <a href="https://www.whiskeyriff.com/2025/04/15/cody-jinks-luke-combs-many-more-country-music-artists-top-the-list-of-most-popular-mlb-walk-up-songs-in-2025/" target="_blank" rel="noopener">canciones de entrada más populares de MLB en 2025</a>.</li>
-            <li><strong>"Hail to the King" — Avenged Sevenfold.</strong> Lenta, pesada, de realeza.</li>
-            <li><strong>"Bury the Light" — Casey Edwards feat. Victor Borba.</strong> Energía de pelea final, de <em>Devil May Cry 5</em>.</li>
-            <li><strong>"Black Skinhead" — Kanye West</strong> <em>(explícita)</em>. Ritmo agresivo y martillante.</li>
-            <li><strong>"X Gon' Give It to Ya" — DMX</strong> <em>(explícita)</em>. Los ladridos empiezan en el primer segundo. Una canción fundacional de bateadores de poder.</li>
-            <li><strong>"'Till I Collapse" — Eminem feat. Nate Dogg</strong> <em>(explícita)</em>. Abre con un beat de pisotón y palmada sin letra hasta cerca de 0:34, así que el intro ya es música de entrada lista.</li>
-            <li><strong>"Remember the Name" — Fort Minor</strong> <em>(explícita — hay versión limpia)</em>. El gancho "Ten percent luck…" llega temprano, alrededor de 0:22.</li>
-            <li><strong>"DNA." — Kendrick Lamar</strong> <em>(explícita)</em>. Construye tensión y la libera.</li>
-            <li><strong>"HUMBLE." — Kendrick Lamar</strong> <em>(explícita)</em>. El gancho "Be humble… sit down" no llega hasta cerca de 0:58, así que pon ahí tu punto de inicio.</li>
-            <li><strong>"Big Dawgs" — Hanumankind y Kalmi</strong> <em>(explícita — hay versión limpia)</em>. Pesada y con actitud, hecha para el cuarto bate.</li>
-            <li><strong>"Pray Hard" — BigXthaPlug y Luke Combs</strong> <em>(explícita — hay versión limpia)</em>. Un crossover de country-rap con peso de verdad.</li>
-            <li><strong>"Believer" — Imagine Dragons.</strong> Batería martillante y un coro enorme.</li>
+            <li><strong>“God's Gonna Cut You Down” — Johnny Cash.</strong> Lenta, de pisotones y ominosa. Estuvo entre las <a href="https://www.whiskeyriff.com/2025/04/15/cody-jinks-luke-combs-many-more-country-music-artists-top-the-list-of-most-popular-mlb-walk-up-songs-in-2025/" target="_blank" rel="noopener">canciones de entrada más populares de MLB en 2025</a>.</li>
+            <li><strong>“Hail to the King” — Avenged Sevenfold.</strong> Lenta, pesada, de realeza.</li>
+            <li><strong>“Bury the Light” — Casey Edwards feat. Victor Borba.</strong> Energía de pelea final, de <em>Devil May Cry 5</em>.</li>
+            <li><strong>“Black Skinhead” — Kanye West</strong> <em>(explícita)</em>. Ritmo agresivo y martillante.</li>
+            <li><strong>“X Gon' Give It to Ya” — DMX</strong> <em>(explícita)</em>. Los ladridos empiezan en el primer segundo. Una canción fundacional de bateadores de poder.</li>
+            <li><strong>“'Till I Collapse” — Eminem feat. Nate Dogg</strong> <em>(explícita)</em>. Abre con un beat de pisotón y palmada sin letra hasta cerca de 0:34, así que el intro ya es música de entrada lista.</li>
+            <li><strong>“Remember the Name” — Fort Minor</strong> <em>(explícita — hay versión limpia)</em>. El gancho “Ten percent luck…” llega temprano, alrededor de 0:22.</li>
+            <li><strong>“DNA.” — Kendrick Lamar</strong> <em>(explícita)</em>. Construye tensión y la libera.</li>
+            <li><strong>“HUMBLE.” — Kendrick Lamar</strong> <em>(explícita)</em>. El gancho “Be humble… sit down” no llega hasta cerca de 0:58, así que pon ahí tu punto de inicio.</li>
+            <li><strong>“Big Dawgs” — Hanumankind y Kalmi</strong> <em>(explícita — hay versión limpia)</em>. Pesada y con actitud, hecha para el cuarto bate.</li>
+            <li><strong>“Pray Hard” — BigXthaPlug y Luke Combs</strong> <em>(explícita — hay versión limpia)</em>. Un crossover de country-rap con peso de verdad.</li>
+            <li><strong>“Believer” — Imagine Dragons.</strong> Batería martillante y un coro enorme.</li>
         </ol>
 
         <h2 id="speed">Canciones para velocidad y primeros bates</h2>
         <p>Para el primer bate, el ladrón de bases, el niño chico pero rápido. Mucha energía, ganchos rápidos.</p>
         <ol start="68">
-            <li><strong>"Run the World (Girls)" — Beyoncé</strong> <em>(explícita — hay versión limpia)</em>. Gran opción para la primera bate en softbol.</li>
-            <li><strong>"7 Rings" — Ariana Grande</strong> <em>(explícita)</em>. Confiada, build-up rápido.</li>
-            <li><strong>"On to the Next One" — Jay-Z feat. Swizz Beatz</strong> <em>(explícita)</em>. Energía elegante e implacable.</li>
-            <li><strong>"Heads Will Roll" — Yeah Yeah Yeahs.</strong> Entrada subestimada, tempo rápido.</li>
-            <li><strong>"Take Me Out" — Franz Ferdinand.</strong> El famoso golpe de batería y el riff llegan después del intro lento, alrededor de 0:53. Pon ahí tu punto de inicio.</li>
-            <li><strong>"Pretty Girls Walk" — Big Boss Vette</strong> <em>(explícita — hay versión limpia)</em>. Música para pavonearse, ideal para la primera bate en softbol.</li>
-            <li><strong>"Levels" — Avicii.</strong> Limpia, con una de las melodías de sintetizador más famosas del EDM.</li>
-            <li><strong>"Whatever It Takes" — Imagine Dragons.</strong> Apertura limpia y rápida.</li>
-            <li><strong>"Thunder" — Imagine Dragons.</strong> Apertura vocal distintiva.</li>
-            <li><strong>"Counting Stars" — OneRepublic.</strong> Tempo constante, entrada fácil.</li>
+            <li><strong>“Run the World (Girls)” — Beyoncé</strong> <em>(explícita — hay versión limpia)</em>. Gran opción para la primera bate en softbol.</li>
+            <li><strong>“7 Rings” — Ariana Grande</strong> <em>(explícita)</em>. Confiada, build-up rápido.</li>
+            <li><strong>“On to the Next One” — Jay-Z feat. Swizz Beatz</strong> <em>(explícita)</em>. Energía elegante e implacable.</li>
+            <li><strong>“Heads Will Roll” — Yeah Yeah Yeahs.</strong> Entrada subestimada, tempo rápido.</li>
+            <li><strong>“Take Me Out” — Franz Ferdinand.</strong> El famoso golpe de batería y el riff llegan después del intro lento, alrededor de 0:53. Pon ahí tu punto de inicio.</li>
+            <li><strong>“Pretty Girls Walk” — Big Boss Vette</strong> <em>(explícita — hay versión limpia)</em>. Música para pavonearse, ideal para la primera bate en softbol.</li>
+            <li><strong>“Levels” — Avicii.</strong> Limpia, con una de las melodías de sintetizador más famosas del EDM.</li>
+            <li><strong>“Whatever It Takes” — Imagine Dragons.</strong> Apertura limpia y rápida.</li>
+            <li><strong>“Thunder” — Imagine Dragons.</strong> Apertura vocal distintiva.</li>
+            <li><strong>“Counting Stars” — OneRepublic.</strong> Tempo constante, entrada fácil.</li>
         </ol>
 
         <h2 id="closer">Canciones para cerradores y lanzadores</h2>
         <p>Para el niño que toma el montículo. La caminata desde el bullpen es su propio momento, y estas canciones cierran juegos.</p>
         <ol start="78">
-            <li><strong>"Enter Sandman" — Metallica.</strong> La canción original de cerrador. Mariano Rivera entraba con ella en Yankee Stadium desde <a href="https://africa.espn.com/mlb/story/_/id/34629422/how-closer-entrances-became-show-stopping-mlb-entertainment" target="_blank" rel="noopener">1999</a> hasta que <a href="https://www.mlb.com/news/mariano-rivera-synonymous-with-enter-sandman-c303010648" target="_blank" rel="noopener">se retiró en 2013</a>.</li>
-            <li><strong>"Hells Bells" — AC/DC.</strong> La entrada de Trevor Hoffman en San Diego <a href="https://www.mlb.com/stories/trevor-hoffman-career-timeline" target="_blank" rel="noopener">a partir de 1998</a>. La campana que abre la canción es su propia advertencia.</li>
-            <li><strong>"Narco" — Blasterjaxx y Timmy Trumpet.</strong> La entrada con trompeta de Edwin Díaz, en la <a href="https://www.mlb.com/entertainment/walk-up/lad" target="_blank" rel="noopener">lista 2026 de los Dodgers</a>. Casi todo trompeta, con un breve sample vocal.</li>
-            <li><strong>"Wild Thing" — X.</strong> La canción de entrada de Ricky Vaughn en <em><a href="https://www.avclub.com/is-major-leagues-rick-vaughn-punk-we-asked-riot-fest-b-1818781819" target="_blank" rel="noopener">Major League</a></em>. Siempre engancha a los papás.</li>
-            <li><strong>"Get Ready for This" — 2 Unlimited.</strong> Un <a href="https://en.wikipedia.org/wiki/Get_Ready_for_This" target="_blank" rel="noopener">clásico de las arenas deportivas</a>.</li>
-            <li><strong>"Crazy Train" — Ozzy Osbourne.</strong> "All aboard!": el grito de apertura hace el trabajo.</li>
-            <li><strong>"Sweet Child O' Mine" — Guns N' Roses.</strong> El riff de apertura es inconfundible.</li>
-            <li><strong>"In the Air Tonight" — Phil Collins.</strong> El famoso redoble de batería llega cerca del minuto 3:40. Pon el punto de inicio justo antes.</li>
-            <li><strong>"Smells Like Teen Spirit" — Nirvana.</strong> Cuatro acordes y todos la conocen.</li>
-            <li><strong>"Hard Fought Hallelujah" — Brandon Lake y Jelly Roll.</strong> Un gran crescendo de gospel-rock hecho para el público. Dice "hell" una vez, por eso va aquí y no en la lista juvenil.</li>
-            <li><strong>"Hall of Fame" — The Script feat. will.i.am.</strong> Aspiracional. Dice "hell" una vez ("walk straight through hell").</li>
+            <li><strong>“Enter Sandman” — Metallica.</strong> La canción original de cerrador. Mariano Rivera entraba con ella en Yankee Stadium desde <a href="https://africa.espn.com/mlb/story/_/id/34629422/how-closer-entrances-became-show-stopping-mlb-entertainment" target="_blank" rel="noopener">1999</a> hasta que <a href="https://www.mlb.com/news/mariano-rivera-synonymous-with-enter-sandman-c303010648" target="_blank" rel="noopener">se retiró en 2013</a>.</li>
+            <li><strong>“Hells Bells” — AC/DC.</strong> La entrada de Trevor Hoffman en San Diego <a href="https://www.mlb.com/stories/trevor-hoffman-career-timeline" target="_blank" rel="noopener">a partir de 1998</a>. La campana que abre la canción es su propia advertencia.</li>
+            <li><strong>“Narco” — Blasterjaxx y Timmy Trumpet.</strong> La entrada con trompeta de Edwin Díaz, en la <a href="https://www.mlb.com/entertainment/walk-up/lad" target="_blank" rel="noopener">lista 2026 de los Dodgers</a>. Casi todo trompeta, con un breve sample vocal.</li>
+            <li><strong>“Wild Thing” — X.</strong> La canción de entrada de Ricky Vaughn en <em><a href="https://www.avclub.com/is-major-leagues-rick-vaughn-punk-we-asked-riot-fest-b-1818781819" target="_blank" rel="noopener">Major League</a></em>. Siempre engancha a los papás.</li>
+            <li><strong>“Get Ready for This” — 2 Unlimited.</strong> Un <a href="https://en.wikipedia.org/wiki/Get_Ready_for_This" target="_blank" rel="noopener">clásico de las arenas deportivas</a>.</li>
+            <li><strong>“Crazy Train” — Ozzy Osbourne.</strong> “All aboard!”: el grito de apertura hace el trabajo.</li>
+            <li><strong>“Sweet Child O' Mine” — Guns N' Roses.</strong> El riff de apertura es inconfundible.</li>
+            <li><strong>“In the Air Tonight” — Phil Collins.</strong> El famoso redoble de batería llega cerca del minuto 3:40. Pon el punto de inicio justo antes.</li>
+            <li><strong>“Smells Like Teen Spirit” — Nirvana.</strong> Cuatro acordes y todos la conocen.</li>
+            <li><strong>“Hard Fought Hallelujah” — Brandon Lake y Jelly Roll.</strong> Un gran crescendo de gospel-rock hecho para el público. Dice “hell” una vez, por eso va aquí y no en la lista juvenil.</li>
+            <li><strong>“Hall of Fame” — The Script feat. will.i.am.</strong> Aspiracional. Dice “hell” una vez (“walk straight through hell”).</li>
         </ol>
 
         <h2 id="youth">Opciones familiares (juveniles y Little League)</h2>
-        <p>Para tee-ball, Little League y cualquier juego donde quieras hype sin preocupaciones. Cada canción de abajo es limpia tal como salió (no necesitas versión de radio) y no trata temas de drogas, sexo ni violencia. Leímos la letra completa de cada una: sin groserías (ni siquiera "hell" o "damn") y sin imágenes de armas o balas, aunque sean metáforas. Algunas favoritas como "Believer", "Thunder" y "Centuries" no pasaron esa revisión, así que están en otras secciones de arriba. También puedes tomar prestadas opciones limpias de arriba, como "Sandstorm", "Levels", "Whatever It Takes" y "We Will Rock You".</p>
+        <p>Para tee-ball, Little League y cualquier juego donde quieras hype sin preocupaciones. Cada canción de abajo es limpia tal como salió (no necesitas versión de radio) y no trata temas de drogas, sexo ni violencia. Leímos la letra completa de cada una: sin groserías (ni siquiera “hell” o “damn”) y sin imágenes de armas o balas, aunque sean metáforas. Algunas favoritas como “Believer”, “Thunder” y “Centuries” no pasaron esa revisión, así que están en otras secciones de arriba. También puedes tomar prestadas opciones limpias de arriba, como “Sandstorm”, “Levels”, “Whatever It Takes” y “We Will Rock You”.</p>
         <ol start="89">
-            <li><strong>"Golden" — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> Número 6 en el <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Hot 100 de fin de año 2026 de Billboard</a>, y varios equipos de MLB hicieron <a href="https://www.netflix.com/tudum/articles/kpop-demon-hunters-mlb" target="_blank" rel="noopener">noches temáticas de <em>KPop Demon Hunters</em></a> en 2026.</li>
-            <li><strong>"UP!" — Forrest Frank y Connor Price.</strong> Hip-hop cristiano brillante y saltarín, con un gancho para gritar todos juntos.</li>
-            <li><strong>"Dai Dai" — Shakira y Burna Boy.</strong> El <a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">himno oficial del Mundial de la FIFA 2026</a>. El título significa "vamos, dale, dale".</li>
-            <li><strong>"Eye of the Tiger" — Survivor.</strong> Cursi al máximo, y funciona con niños de 8 años siempre.</li>
-            <li><strong>"We Are the Champions" — Queen.</strong> Icónica y familiar.</li>
-            <li><strong>"CAN'T STOP THE FEELING!" — Justin Timberlake.</strong> Pura alegría.</li>
-            <li><strong>"Best Day of My Life" — American Authors.</strong> Entrada alegre para el niño que sonríe y batea.</li>
-            <li><strong>"Roar" — Katy Perry.</strong> Gran opción para softbol.</li>
-            <li><strong>"Fight Song" — Rachel Platten.</strong> El coro pega como video de hype.</li>
-            <li><strong>"Stronger (What Doesn't Kill You)" — Kelly Clarkson.</strong> Himnal y limpia.</li>
-            <li><strong>"Happy" — Pharrell Williams.</strong> Para el niño que juega solo por amor al juego.</li>
-            <li><strong>"High Hopes" — Panic! at the Disco.</strong> El gancho de metales es oro para una entrada.</li>
+            <li><strong>“Golden” — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> Número 6 en el <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Hot 100 de fin de año 2026 de Billboard</a>, y varios equipos de MLB hicieron <a href="https://www.netflix.com/tudum/articles/kpop-demon-hunters-mlb" target="_blank" rel="noopener">noches temáticas de <em>KPop Demon Hunters</em></a> en 2026.</li>
+            <li><strong>“UP!” — Forrest Frank y Connor Price.</strong> Hip-hop cristiano brillante y saltarín, con un gancho para gritar todos juntos.</li>
+            <li><strong>“Dai Dai” — Shakira y Burna Boy.</strong> El <a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">himno oficial del Mundial de la FIFA 2026</a>. El título significa “vamos, dale, dale”.</li>
+            <li><strong>“Eye of the Tiger” — Survivor.</strong> Cursi al máximo, y funciona con niños de 8 años siempre.</li>
+            <li><strong>“We Are the Champions” — Queen.</strong> Icónica y familiar.</li>
+            <li><strong>“CAN'T STOP THE FEELING!” — Justin Timberlake.</strong> Pura alegría.</li>
+            <li><strong>“Best Day of My Life” — American Authors.</strong> Entrada alegre para el niño que sonríe y batea.</li>
+            <li><strong>“Roar” — Katy Perry.</strong> Gran opción para softbol.</li>
+            <li><strong>“Fight Song” — Rachel Platten.</strong> El coro pega como video de hype.</li>
+            <li><strong>“Stronger (What Doesn't Kill You)” — Kelly Clarkson.</strong> Himnal y limpia.</li>
+            <li><strong>“Happy” — Pharrell Williams.</strong> Para el niño que juega solo por amor al juego.</li>
+            <li><strong>“High Hopes” — Panic! at the Disco.</strong> El gancho de metales es oro para una entrada.</li>
         </ol>
 
         <h2 id="how-to-play">Cómo reproducirlas el día del juego</h2>
         <p>Las canciones de arriba son la parte fácil. Lo difícil es ponerlas durante un juego real. Entrenadores y papás que intentan ser DJ desde el dugout con una playlist manual usualmente terminan con: la canción equivocada sonando, la canción empezando en el momento equivocado, o sin música en absoluto porque el siguiente bateador llegó mientras seguían buscando.</p>
 
-        <p><strong>OnDeckDJ</strong> existe para resolver exactamente esto. Configuras la alineación una vez antes del juego, eliges una canción para cada jugador desde Apple Music o tus archivos locales, y agregas un anuncio IA por jugador ("Ahora bateando, número 7, Caleb Wilson"). El día del juego tocas la ficha del siguiente bateador y todo simplemente pasa: el locutor suena, la canción entra con fade, el volumen baja para el anuncio y regresa al instante. Botones grandes. Sin complicaciones.</p>
+        <p><strong>OnDeckDJ</strong> existe para resolver exactamente esto. Configuras la alineación una vez antes del juego, eliges una canción para cada jugador desde Apple Music o tus archivos locales, y agregas un anuncio IA por jugador (“Ahora bateando, número 7, Caleb Wilson”). El día del juego tocas la ficha del siguiente bateador y todo simplemente pasa: el locutor suena, la canción entra con fade, el volumen baja para el anuncio y regresa al instante. Botones grandes. Sin complicaciones.</p>
 
         <p>Si te cansaste de ser el papá pegado a la laptop, o el entrenador que se salta la música porque es demasiado lío, la app hace la parte difícil. Gratis para empezar con un equipo y 15 créditos de voz, suficiente para anunciar una alineación completa de 12 jugadores.</p>
 
@@ -309,8 +278,15 @@
     </article>
 
     <footer>
-        <p>© 2026 OnDeckDJ · <a href="/es/">Inicio</a> · <a href="/blog/100-best-baseball-walk-up-songs-2026.html">English version</a> · <a href="/privacy-policy.html">Privacidad</a></p>
-    </footer>
+  <div class="footer-links">
+    <a href="/es/">Inicio</a>
+    <a href="/">English</a>
+    <a href="/privacy-policy.html">Privacidad</a>
+    <a href="/support.html">Soporte</a>
+    <a href="mailto:support@ondeckdj.app">Contacto</a>
+  </div>
+  <p>© 2026 OnDeckDJ. Todos los derechos reservados.</p>
+</footer>
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -52,57 +52,27 @@
     }
     </script>
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0a1628; color: #f5f5f7; line-height: 1.7; }
-        a { color: #6ab8ff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        .topnav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: rgba(10,22,40,0.9); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 10; }
-        .topnav-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #fff; font-size: 1.1rem; }
-        .topnav-icon { width: 28px; height: 28px; border-radius: 6px; }
-        .topnav a { color: #fff; }
-        .topnav-right { display: flex; align-items: center; gap: 18px; }
-        .topnav-link { color: rgba(255,255,255,0.7) !important; font-size: 0.875rem; font-weight: 500; }
-        .topnav-link:hover { color: #fff !important; text-decoration: none !important; }
-        .topnav-cta { background: #0071e3; color: #fff !important; padding: 8px 16px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; }
-        .topnav-cta:hover { background: #0077ed; text-decoration: none !important; }
-        article { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
-        .article-header { margin-bottom: 32px; padding-bottom: 24px; border-bottom: 1px solid rgba(255,255,255,0.08); }
-        .article-meta { font-size: 0.875rem; color: rgba(255,255,255,0.5); margin-bottom: 12px; }
-        h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 16px; color: #fff; }
-        .lede { font-size: 1.125rem; color: rgba(255,255,255,0.75); }
-        h2 { font-size: 1.625rem; font-weight: 700; margin: 48px 0 16px; color: #fff; letter-spacing: -0.01em; }
-        h3 { font-size: 1.25rem; font-weight: 700; margin: 28px 0 8px; color: #fff; }
-        p { margin-bottom: 18px; color: rgba(255,255,255,0.85); }
-        ol, ul { margin: 0 0 24px 24px; }
-        li { margin-bottom: 10px; color: rgba(255,255,255,0.85); }
-        li strong { color: #fff; }
-        .callout { background: rgba(255,255,255,0.05); border-left: 3px solid #6ab8ff; border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 24px 0; }
-        .step-box { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; }
-        .step-box h3 { margin-top: 0; }
-        .step-num { display: inline-block; background: #0071e3; color: #fff; border-radius: 50%; width: 28px; height: 28px; text-align: center; font-weight: 700; line-height: 28px; font-size: 0.85rem; margin-right: 8px; vertical-align: middle; }
-        .script-block { background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 16px 18px; margin: 12px 0 20px; font-family: ui-monospace, 'SF Mono', Menlo, monospace; font-size: 0.92rem; color: #e5e9f0; }
-        .cta-box { background: linear-gradient(135deg, rgba(0,113,227,0.15), rgba(45,24,16,0.4)); border: 1px solid rgba(106,184,255,0.25); border-radius: 14px; padding: 24px; margin: 32px 0; text-align: center; }
-        .cta-box h3 { margin-top: 0; font-size: 1.125rem; }
-        .cta-box p { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-        .cta-box a { display: inline-block; background: #0071e3; color: #fff !important; padding: 12px 24px; border-radius: 10px; font-weight: 600; text-decoration: none !important; }
-        .cta-box a:hover { background: #0077ed; }
-        footer { border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 24px; text-align: center; color: rgba(255,255,255,0.4); font-size: 0.875rem; }
-        @media (max-width: 600px) { h1 { font-size: 1.75rem; } h2 { font-size: 1.375rem; } article { padding: 24px 20px 60px; } }
-            /* Visual polish (2026-12) */
-        h2, h3 { line-height: 1.3; }
-        .topnav-link, .topnav-cta { white-space: nowrap; }
-        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=20261204">
 </head>
 <body>
-    <nav class="topnav">
-        <a href="/" class="topnav-brand"><img src="/app-icon.png" alt="OnDeckDJ icon" class="topnav-icon">OnDeckDJ</a>
-        <div class="topnav-right">
-            <a href="/blog/" class="topnav-link">← Blog</a>
-            <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-record" class="topnav-cta">Get the App</a>
-        </div>
-    </nav>
+    <nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <img src="/app-icon.png" alt="OnDeckDJ icon">
+      OnDeckDJ
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-record" class="nav-cta">Get the App</a>
+    </div>
+  </div>
+</nav>
 
     <article>
         <header class="article-header">
@@ -120,7 +90,7 @@
         <p>If you have OnDeckDJ installed and don't want to deal with audio software:</p>
         <ol>
             <li>Open OnDeckDJ → tap any player → tap the announcer voice section.</li>
-            <li>Choose <strong>"Record Your Own"</strong>.</li>
+            <li>Choose <strong>“Record Your Own”</strong>.</li>
             <li>Tap record, deliver the announcement (3-5 seconds), tap stop.</li>
             <li>Trim the silence using the in-app trimmer.</li>
             <li>Save. Repeat for the rest of the lineup.</li>
@@ -141,7 +111,7 @@
         <p>You don't need a paid DAW for this. Three free options that work great:</p>
         <ul>
             <li><strong>Voice Memos (iOS/macOS, free, built-in):</strong> Best for the iPhone-mic approach.</li>
-            <li><strong>GarageBand (macOS, free):</strong> Built-in to every Mac. Has a "narration" preset that's perfect for announcements.</li>
+            <li><strong>GarageBand (macOS, free):</strong> Built-in to every Mac. Has a “narration” preset that's perfect for announcements.</li>
             <li><strong>Audacity (Windows/Mac/Linux, free):</strong> Open-source classic. Slightly clunky UI but does everything you need.</li>
         </ul>
 
@@ -151,19 +121,19 @@
         <h2>Writing the script</h2>
         <p>The format that works best for youth baseball walk-ups:</p>
 
-        <div class="script-block">"Now batting, number twenty-three, Bryce Harper."</div>
+        <div class="script-block">“Now batting, number twenty-three, Bryce Harper.”</div>
 
         <p>Three components, in this order. Why it works:</p>
         <ul>
-            <li><strong>"Now batting"</strong> sets the context — the listener knows immediately what kind of announcement this is.</li>
-            <li><strong>"Number [X]"</strong> gives a piece of identifying info that's recognizable from the field. Coaches and umpires use jersey numbers more than names.</li>
+            <li><strong>“Now batting”</strong> sets the context — the listener knows immediately what kind of announcement this is.</li>
+            <li><strong>“Number [X]”</strong> gives a piece of identifying info that's recognizable from the field. Coaches and umpires use jersey numbers more than names.</li>
             <li><strong>The player's name comes last.</strong> Always. The name is the emotional payoff and should land at the end so the song can drop after it.</li>
         </ul>
 
-        <p>Keep it under 5 seconds. Anything longer eats into the song's walk-up window. If you have a player with a long name (e.g., "Alessandra Rodriguez-Fernandez"), shorten the announcement: "Now batting, number 12, Alessandra."</p>
+        <p>Keep it under 5 seconds. Anything longer eats into the song's walk-up window. If you have a player with a long name (e.g., “Alessandra Rodriguez-Fernandez”), shorten the announcement: “Now batting, number 12, Alessandra.”</p>
 
         <div class="callout">
-            <strong>Variations to consider:</strong> "Coming to the plate, your shortstop, number 7, Maya Chen." — adds position. "From Springfield, Missouri, number 4, Tyler Johnson." — adds hometown. Both work for tournament settings; both are slightly long for regular-season games.
+            <strong>Variations to consider:</strong> “Coming to the plate, your shortstop, number 7, Maya Chen.” — adds position. “From Springfield, Missouri, number 4, Tyler Johnson.” — adds hometown. Both work for tournament settings; both are slightly long for regular-season games.
         </div>
 
         <h2>How to actually deliver the line</h2>
@@ -173,16 +143,16 @@
         <p>Imagine you're announcing to a crowd of 50 people in an outdoor space — not yelling, but reaching the back row. Speak from your diaphragm. If you whisper or speak too softly, the recording will need to be amplified post-production, which adds noise.</p>
 
         <h3>2. Pause where the punctuation pauses</h3>
-        <p>Stadium announcers naturally drop a beat between each phrase: "Now batting... [pause]... number twenty-three... [pause]... Bryce Harper." The pauses give the words weight and let the listener process each piece of info.</p>
+        <p>Stadium announcers naturally drop a beat between each phrase: “Now batting... [pause]... number twenty-three... [pause]... Bryce Harper.” The pauses give the words weight and let the listener process each piece of info.</p>
 
         <h3>3. Stretch the name</h3>
-        <p>The single most-recognizable trait of stadium announcing is the elongated final syllable on the last name. "Bryce HAR-PER," with emphasis and length on the last syllable. Try a recording without it, then with it. The difference is dramatic.</p>
+        <p>The single most-recognizable trait of stadium announcing is the elongated final syllable on the last name. “Bryce HAR-PER,” with emphasis and length on the last syllable. Try a recording without it, then with it. The difference is dramatic.</p>
 
         <h3>4. Record multiple takes</h3>
         <p>Don't try to nail the announcement in one take. Record 3-5 versions of each player's intro, then pick the best one. Different intonations work differently for different songs — having options means you can match the announcement to the song's energy.</p>
 
         <h3>5. Stay consistent across players</h3>
-        <p>If you say "Now batting" for one player, say "Now batting" for every player. If you stretch the name on one, stretch the name on all. Inconsistency in the announcement style is more jarring than any individual flaw in a single recording.</p>
+        <p>If you say “Now batting” for one player, say “Now batting” for every player. If you stretch the name on one, stretch the name on all. Inconsistency in the announcement style is more jarring than any individual flaw in a single recording.</p>
 
         <h2>Post-production: trimming and polishing</h2>
 
@@ -193,12 +163,12 @@
 
         <div class="step-box">
             <h3><span class="step-num">2</span>Normalize volume</h3>
-            <p>Use the "Normalize" or "Compressor" effect in your software. Target -3 dB peak level. This makes sure all your announcements play at consistent volume — without it, one will sound loud and the next quiet.</p>
+            <p>Use the “Normalize” or “Compressor” effect in your software. Target -3 dB peak level. This makes sure all your announcements play at consistent volume — without it, one will sound loud and the next quiet.</p>
         </div>
 
         <div class="step-box">
             <h3><span class="step-num">3</span>(Optional) Add light reverb</h3>
-            <p>Stadium announcements have a tiny bit of echo because they're playing through a PA in an open space. To simulate this, add a "small room" or "stadium" reverb at low intensity (about 10-15% wet). Don't overdo it — too much reverb sounds like a school auditorium recording, not a major league ballpark.</p>
+            <p>Stadium announcements have a tiny bit of echo because they're playing through a PA in an open space. To simulate this, add a “small room” or “stadium” reverb at low intensity (about 10-15% wet). Don't overdo it — too much reverb sounds like a school auditorium recording, not a major league ballpark.</p>
         </div>
 
         <div class="step-box">
@@ -230,7 +200,7 @@
         <h2>Common mistakes to avoid</h2>
         <ul>
             <li><strong>Recording in a noisy room.</strong> A fan running, traffic outside, a dishwasher in the kitchen — every background sound shows up in the final recording. Pick the quietest possible space.</li>
-            <li><strong>Mouth too close to the mic.</strong> Causes "plosives" (the popping sound on P and B sounds) and breath noise. Stay 6-8 inches away.</li>
+            <li><strong>Mouth too close to the mic.</strong> Causes “plosives” (the popping sound on P and B sounds) and breath noise. Stay 6-8 inches away.</li>
             <li><strong>Trying to imitate a real announcer.</strong> Be enthusiastic, not theatrical. Forced delivery sounds worse than natural delivery.</li>
             <li><strong>Skipping the trim step.</strong> A half-second of silence before the announcement starts ruins the timing of the walk-up.</li>
             <li><strong>Recording all 12 players in one take.</strong> Take a break between each. Voice fatigue makes the later announcements sound flatter.</li>
@@ -246,8 +216,20 @@
     </article>
 
     <footer>
-        <p>© 2026 OnDeckDJ · <a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy-policy.html">Privacy</a></p>
-    </footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/#features">Features</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <a href="/guides/">Guides</a>
+    <a href="/leagues.html">Leagues</a>
+    <a href="/about.html">About</a>
+    <a href="/privacy-policy.html">Privacy</a>
+    <a href="/support.html">Support</a>
+    <a href="mailto:support@ondeckdj.app">Contact</a>
+  </div>
+  <p>© 2026 OnDeckDJ. All rights reserved.</p>
+</footer>
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

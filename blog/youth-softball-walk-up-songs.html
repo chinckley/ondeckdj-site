@@ -55,162 +55,27 @@
     }
     </script>
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            background: #0a1628;
-            color: #f5f5f7;
-            line-height: 1.7;
-        }
-        a { color: #6ab8ff; text-decoration: none; }
-        a:hover { text-decoration: underline; }
-
-        .topnav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 16px 24px;
-            background: rgba(10,22,40,0.9);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(255,255,255,0.08);
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
-        .topnav-brand {
-            font-weight: 700;
-            color: #fff;
-            font-size: 1.1rem;
-        }
-        .topnav a { color: #fff; }
-        .topnav-cta {
-            background: #0071e3;
-            color: #fff !important;
-            padding: 8px 16px;
-            border-radius: 8px;
-            font-size: 0.875rem;
-            font-weight: 600;
-        }
-        .topnav-cta:hover { background: #0077ed; text-decoration: none !important; }
-        .topnav-brand { display: flex; align-items: center; gap: 10px; }
-        .topnav-icon { width: 28px; height: 28px; border-radius: 6px; }
-        .topnav-right { display: flex; align-items: center; gap: 18px; }
-        .topnav-link { color: rgba(255,255,255,0.7) !important; font-size: 0.875rem; font-weight: 500; transition: color 0.15s; }
-        .topnav-link:hover { color: #fff !important; text-decoration: none !important; }
-
-        article {
-            max-width: 760px;
-            margin: 0 auto;
-            padding: 40px 24px 80px;
-        }
-        .article-header {
-            margin-bottom: 32px;
-            padding-bottom: 24px;
-            border-bottom: 1px solid rgba(255,255,255,0.08);
-        }
-        .article-meta {
-            font-size: 0.875rem;
-            color: rgba(255,255,255,0.5);
-            margin-bottom: 12px;
-        }
-        h1 {
-            font-size: 2.25rem;
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            line-height: 1.2;
-            margin-bottom: 16px;
-            color: #fff;
-        }
-        .lede {
-            font-size: 1.125rem;
-            color: rgba(255,255,255,0.75);
-        }
-        h2 {
-            font-size: 1.625rem;
-            font-weight: 700;
-            margin: 48px 0 16px;
-            color: #fff;
-            letter-spacing: -0.01em;
-        }
-        h3 {
-            font-size: 1.125rem;
-            font-weight: 600;
-            margin: 24px 0 8px;
-            color: #fff;
-        }
-        p { margin-bottom: 18px; color: rgba(255,255,255,0.85); }
-        ol, ul { margin: 0 0 24px 24px; }
-        li { margin-bottom: 10px; color: rgba(255,255,255,0.85); }
-        li strong { color: #fff; }
-
-        .cta-box {
-            background: linear-gradient(135deg, rgba(0,113,227,0.15), rgba(45,24,16,0.4));
-            border: 1px solid rgba(106,184,255,0.25);
-            border-radius: 14px;
-            padding: 24px;
-            margin: 32px 0;
-            text-align: center;
-        }
-        .cta-box h3 {
-            margin-top: 0;
-            font-size: 1.125rem;
-        }
-        .cta-box p { color: rgba(255,255,255,0.75); margin-bottom: 16px; }
-        .cta-box a {
-            display: inline-block;
-            background: #0071e3;
-            color: #fff !important;
-            padding: 12px 24px;
-            border-radius: 10px;
-            font-weight: 600;
-            text-decoration: none !important;
-        }
-        .cta-box a:hover { background: #0077ed; }
-
-        .toc {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.08);
-            border-radius: 12px;
-            padding: 20px 24px;
-            margin: 24px 0 40px;
-        }
-        .toc-title {
-            font-weight: 600;
-            font-size: 0.95rem;
-            margin-bottom: 12px;
-            color: rgba(255,255,255,0.95);
-        }
-        .toc ol { margin-left: 20px; margin-bottom: 0; }
-        .toc li { margin-bottom: 6px; font-size: 0.9rem; }
-
-        footer {
-            border-top: 1px solid rgba(255,255,255,0.08);
-            padding: 32px 24px;
-            text-align: center;
-            color: rgba(255,255,255,0.4);
-            font-size: 0.875rem;
-        }
-
-        @media (max-width: 600px) {
-            h1 { font-size: 1.75rem; }
-            h2 { font-size: 1.375rem; }
-            article { padding: 24px 20px 60px; }
-        }
-            /* Visual polish (2026-12) */
-        h2, h3 { line-height: 1.3; }
-        .topnav-link, .topnav-cta { white-space: nowrap; }
-        :is(.callout, .step-box, .speaker-card, .verdict, .cta-box, .tip, .note-box) > p:last-child { margin-bottom: 0; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css?v=20261204">
 </head>
 <body>
-    <nav class="topnav">
-        <a href="/" class="topnav-brand"><img src="/app-icon.png" alt="OnDeckDJ icon" class="topnav-icon">OnDeckDJ</a>
-        <div class="topnav-right">
-            <a href="/blog/" class="topnav-link">← Blog</a>
-            <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-youth-softball" class="topnav-cta">Get the App</a>
-        </div>
-    </nav>
+    <nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="brand">
+      <img src="/app-icon.png" alt="OnDeckDJ icon">
+      OnDeckDJ
+    </a>
+    <div class="nav-links">
+      <a href="/#features">Features</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691?ct=blog-youth-softball" class="nav-cta">Get the App</a>
+    </div>
+  </div>
+</nav>
 
     <article>
         <header class="article-header">
@@ -233,10 +98,10 @@
             </ol>
         </div>
 
-        <h2 id="why-clean">Why "clean version" isn't always clean</h2>
-        <p>The most common mistake in youth softball music is trusting the label. Apple Music marks a song explicit when it has profanity, but plenty of songs without the tag still aren't right for a field full of ten-year-olds. "Uptown Funk" isn't marked explicit, yet it has "hot damn" and "Fill my cup, put some liquor in it." "Old Town Road" isn't marked explicit either, and it has a line about lean (a codeine drink).</p>
-        <p>So in December 2026 we re-checked every song on this page two ways: Apple Music's explicit tag on the standard release, and a read of the full lyrics, not just the first fifteen seconds. "Clean" here means the standard release isn't marked explicit, and the whole song has no profanity (not even "damn" or "hell") and nothing about sex, drugs, alcohol or violence. We also left out songs with gun or bullet imagery, even when it's a metaphor. A few sports anthems keep their fight-and-grit language: "Eye of the Tiger" is about boxing, and "We Will Rock You" has "blood on your face" in its second verse. Everything below plays as released, with no edit to hunt for.</p>
-        <p>That rule cut some songs you might expect to see. "Hey Ya!", "Uptown Funk", "Old Town Road", "Wagon Wheel" ("a nice long toke"), "Take Me Home, Country Roads" ("misty taste of moonshine"), "Chicken Fried" (cold beer), "Don't Stop Believin'" (wine), "Levitating" ("dance my arse off"), "Shake It Off" ("hella good hair") and "Thunderstruck" (guns and dancers) are all great songs, but none of them meets this page's standard.</p>
+        <h2 id="why-clean">Why “clean version” isn't always clean</h2>
+        <p>The most common mistake in youth softball music is trusting the label. Apple Music marks a song explicit when it has profanity, but plenty of songs without the tag still aren't right for a field full of ten-year-olds. “Uptown Funk” isn't marked explicit, yet it has “hot damn” and “Fill my cup, put some liquor in it.” “Old Town Road” isn't marked explicit either, and it has a line about lean (a codeine drink).</p>
+        <p>So in December 2026 we re-checked every song on this page two ways: Apple Music's explicit tag on the standard release, and a read of the full lyrics, not just the first fifteen seconds. “Clean” here means the standard release isn't marked explicit, and the whole song has no profanity (not even “damn” or “hell”) and nothing about sex, drugs, alcohol or violence. We also left out songs with gun or bullet imagery, even when it's a metaphor. A few sports anthems keep their fight-and-grit language: “Eye of the Tiger” is about boxing, and “We Will Rock You” has “blood on your face” in its second verse. Everything below plays as released, with no edit to hunt for.</p>
+        <p>That rule cut some songs you might expect to see. “Hey Ya!”, “Uptown Funk”, “Old Town Road”, “Wagon Wheel” (“a nice long toke”), “Take Me Home, Country Roads” (“misty taste of moonshine”), “Chicken Fried” (cold beer), “Don't Stop Believin'” (wine), “Levitating” (“dance my arse off”), “Shake It Off” (“hella good hair”) and “Thunderstruck” (guns and dancers) are all great songs, but none of them meets this page's standard.</p>
         <p>Even so, the rule that has never failed a coach is simple: play the part you'll use out loud, at field volume, before game day. And pick a song that gets to the good part fast. A walk-up lasts a handful of seconds, so if the hook hasn't arrived by the time she reaches the box, set a later start point or pick a different song.</p>
 
         <h2 id="feel-good">Feel-Good Starters (great for 8U–10U)</h2>
@@ -250,7 +115,7 @@
             <li><strong>“Count on Me” — Bruno Mars.</strong> Team-first without being corny.</li>
             <li><strong>“Best Day of My Life” — American Authors.</strong> A bright lead-off feel.</li>
             <li><strong>“Walking on Sunshine” — Katrina &amp; The Waves.</strong> About as cheerful as a walk-up gets.</li>
-            <li><strong>“Pocketful of Sunshine” — Natasha Bedingfield.</strong> Upbeat, with a "never gonna break me" streak.</li>
+            <li><strong>“Pocketful of Sunshine” — Natasha Bedingfield.</strong> Upbeat, with a “never gonna break me” streak.</li>
             <li><strong>“How Far I'll Go” — Auli'i Cravalho.</strong> The <em>Moana</em> song for a player who wants something bigger.</li>
             <li><strong>“You're Welcome” — Dwayne Johnson.</strong> Swagger a 9-year-old can pull off.</li>
             <li><strong>“Zero to Hero” — <em>Hercules</em> soundtrack.</strong> Gospel-choir energy and a built-in story.</li>
@@ -262,13 +127,13 @@
         <ol start="14">
             <li><strong>“Fight Song” — Rachel Platten.</strong> Made for a comeback inning.</li>
             <li><strong>“Stronger (What Doesn't Kill You)” — Kelly Clarkson.</strong> Anthemic, with a chorus everyone can shout.</li>
-            <li><strong>“Unstoppable” — Sia.</strong> "I win every single game." Big chorus.</li>
+            <li><strong>“Unstoppable” — Sia.</strong> “I win every single game.” Big chorus.</li>
             <li><strong>“Girl on Fire” — Alicia Keys.</strong> Perfect for a player on a hot streak.</li>
             <li><strong>“Rise Up” — Andra Day.</strong> Slower and powerful, good for a clutch spot.</li>
-            <li><strong>“Rise” — Katy Perry.</strong> "Victory is in my veins." Built for a big moment.</li>
+            <li><strong>“Rise” — Katy Perry.</strong> “Victory is in my veins.” Built for a big moment.</li>
             <li><strong>“Who Says” — Selena Gomez.</strong> A confidence song for the player who needs one.</li>
-            <li><strong>“Unwritten” — Natasha Bedingfield.</strong> "Today is where your book begins."</li>
-            <li><strong>“Survivor” — Destiny's Child.</strong> "I'm not gon' give up, I'm not gon' stop."</li>
+            <li><strong>“Unwritten” — Natasha Bedingfield.</strong> “Today is where your book begins.”</li>
+            <li><strong>“Survivor” — Destiny's Child.</strong> “I'm not gon' give up, I'm not gon' stop.”</li>
             <li><strong>“I'm Still Standing” — Elton John.</strong> For the player bouncing back from a rough game.</li>
             <li><strong>“Surface Pressure” — Jessica Darrow.</strong> From <em>Encanto</em>, for the player the team leans on.</li>
             <li><strong>“Born for This” — The Score.</strong> Drums and a chant-along chorus.</li>
@@ -289,12 +154,12 @@
         <ol start="30">
             <li><strong>“Golden” — HUNTR/X (<em>KPop Demon Hunters</em>).</strong> No. 6 on <a href="https://www.billboard.com/charts/year-end/2026/hot-100-songs/" target="_blank" rel="noopener">Billboard's 2026 year-end Hot 100</a>.</li>
             <li><strong>“Dynamite” — BTS.</strong> Bright and immediate.</li>
-            <li><strong>“Dai Dai” — Shakira &amp; Burna Boy.</strong> The <a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">official 2026 FIFA World Cup anthem</a>, and it's built for athletes: "Dai dai &hellip; dale, allez, let's go."</li>
+            <li><strong>“Dai Dai” — Shakira &amp; Burna Boy.</strong> The <a href="https://www.foxsports.com/articles/other/shakira-and-burna-boy-release-official-2026-fifa-world-cup-anthem-dai-dai" target="_blank" rel="noopener">official 2026 FIFA World Cup anthem</a>, and it's built for athletes: “Dai dai &hellip; dale, allez, let's go.”</li>
             <li><strong>“Firework” — Katy Perry.</strong> Big-finish energy.</li>
             <li><strong>“Cheap Thrills” — Sia.</strong> A steady tempo that's easy to time.</li>
             <li><strong>“Shut Up and Dance” — WALK THE MOON.</strong> Fast and instantly known.</li>
-            <li><strong>“UP!” — Forrest Frank &amp; Connor Price.</strong> "I was down but now I'm up," and a line about swinging the bat.</li>
-            <li><strong>“NO L's” — Forrest Frank.</strong> "This like a home run straight off of the bat." For the player who doesn't take losses.</li>
+            <li><strong>“UP!” — Forrest Frank &amp; Connor Price.</strong> “I was down but now I'm up,” and a line about swinging the bat.</li>
+            <li><strong>“NO L's” — Forrest Frank.</strong> “This like a home run straight off of the bat.” For the player who doesn't take losses.</li>
             <li><strong>“Celebration” — Kool &amp; The Gang.</strong> The parents will sing it before the kids do.</li>
             <li><strong>“September” — Earth, Wind &amp; Fire.</strong> Pure good mood from the first horn.</li>
             <li><strong>“Mr. Blue Sky” — Electric Light Orchestra.</strong> Sunny and bouncy, a great pick for a day game.</li>
@@ -306,7 +171,7 @@
         <ol start="42">
             <li><strong>“Heads Carolina, Tails California” — Jo Dee Messina.</strong> The throwback with a coin-flip hook.</li>
             <li><strong>“Born to Fly” — Sara Evans.</strong> A small-town girl with big plans. A natural softball fit.</li>
-            <li><strong>“Mountain Music” — Alabama.</strong> It has a line about "playin' baseball with chert rocks, usin' sawmill slabs for bats."</li>
+            <li><strong>“Mountain Music” — Alabama.</strong> It has a line about “playin' baseball with chert rocks, usin' sawmill slabs for bats.”</li>
             <li><strong>“Buy Dirt” — Jordan Davis.</strong> Warm and grounded. Better for a calm player than a hype one.</li>
             <li><strong>“Life Is a Highway” — Rascal Flatts.</strong> From <em>Cars</em>, driving and familiar.</li>
             <li><strong>“Footloose” — Kenny Loggins.</strong> Instant energy, and every parent knows it.</li>
@@ -323,9 +188,9 @@
             <li><strong>“Jump” — Van Halen.</strong> That synth riff is a walk-up on its own.</li>
             <li><strong>“The Final Countdown” — Europe.</strong> Over the top in exactly the right way.</li>
             <li><strong>“Gonna Fly Now” — Bill Conti.</strong> The <em>Rocky</em> theme, almost all horns with only a few sung words.</li>
-            <li><strong>“Levels” — Avicii.</strong> A huge synth lead, and the only words are "I get a good feeling."</li>
+            <li><strong>“Levels” — Avicii.</strong> A huge synth lead, and the only words are “I get a good feeling.”</li>
             <li><strong>“Sandstorm” — Darude.</strong> Instrumental, relentless, and loud in the best way.</li>
-            <li><strong>“Kernkraft 400” — Zombie Nation.</strong> An instrumental chant-along. The only words are "Zombie Nation."</li>
+            <li><strong>“Kernkraft 400” — Zombie Nation.</strong> An instrumental chant-along. The only words are “Zombie Nation.”</li>
             <li><strong>“Victory” — Two Steps From Hell.</strong> Cinematic trailer music with no lyrics.</li>
             <li><strong>“Heart of Courage” — Thomas Bergersen (Two Steps From Hell).</strong> Another wordless trailer piece, good for a pitcher.</li>
         </ol>
@@ -338,7 +203,7 @@
 
         <h2 id="how-to-play">Running the music on game day</h2>
         <p>The music is only as good as the person operating it, and that person is usually a parent who volunteered and is now trying to scroll a playlist while a nine-year-old is already in the box. It goes wrong the same way every time: the wrong song, the right song starting in the middle of a verse, or nothing at all.</p>
-        <p><strong>OnDeckDJ</strong> handles it. Set the lineup once, pick a song per player from Apple Music or your own files, and add an AI announcer intro for each — "Now batting, number 12, Ava Martinez." On game day it is one tap per batter: the announcer plays, the song fades in underneath, the volume ducks for the call and comes back up. Big buttons, no scrolling, and it keeps its place in the order for you.</p>
+        <p><strong>OnDeckDJ</strong> handles it. Set the lineup once, pick a song per player from Apple Music or your own files, and add an AI announcer intro for each — “Now batting, number 12, Ava Martinez.” On game day it is one tap per batter: the announcer plays, the song fades in underneath, the volume ducks for the call and comes back up. Big buttons, no scrolling, and it keeps its place in the order for you.</p>
         <p>There is also a sound-effect board for home runs and strikeouts, background music between innings so the field is not silent, and an Apple Watch app so you can run the whole thing from the coach's box. Free to start with one team, twelve players, and fifteen voice credits.</p>
 
         <div class="cta-box">
@@ -358,8 +223,20 @@
     </article>
 
     <footer>
-        <p>© 2026 OnDeckDJ · <a href="/">Home</a> · <a href="/privacy-policy.html">Privacy</a> </p>
-    </footer>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/#features">Features</a>
+    <a href="/#pricing">Pricing</a>
+    <a href="/blog/">Blog</a>
+    <a href="/guides/">Guides</a>
+    <a href="/leagues.html">Leagues</a>
+    <a href="/about.html">About</a>
+    <a href="/privacy-policy.html">Privacy</a>
+    <a href="/support.html">Support</a>
+    <a href="mailto:support@ondeckdj.app">Contact</a>
+  </div>
+  <p>© 2026 OnDeckDJ. All rights reserved.</p>
+</footer>
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

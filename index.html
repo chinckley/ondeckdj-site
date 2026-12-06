@@ -30,15 +30,35 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "OnDeckDJ: Walk-Up Song Intros",
-  "operatingSystem": "iOS",
-  "applicationCategory": "SportsApplication",
-  "description": "Baseball and softball walk-up music app with AI announcer, lineup management, and one-tap stadium intros for every batter.",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "url": "https://apps.apple.com/us/app/ondeckdj-walk-up-song-intros/id6761138691",
-  "image": "https://www.ondeckdj.app/og-image.png",
-  "publisher": { "@type": "Organization", "name": "OnDeckDJ", "url": "https://www.ondeckdj.app/" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.ondeckdj.app/#organization",
+      "name": "OnDeckDJ",
+      "alternateName": ["OnDeckDJ Walk Up Songs", "ondeckdj.app"],
+      "url": "https://www.ondeckdj.app/",
+      "logo": "https://www.ondeckdj.app/app-icon.png",
+      "email": "support@ondeckdj.app",
+      "founder": { "@type": "Person", "name": "Chris Hinckley" },
+      "sameAs": [
+        "https://apps.apple.com/us/app/ondeckdj-walk-up-songs/id6761138691",
+        "https://apps.apple.com/us/developer/christopher-james-hinckley/id1887963091"
+      ]
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://www.ondeckdj.app/#app",
+      "name": "OnDeckDJ: Walk Up Songs",
+      "operatingSystem": "iOS",
+      "applicationCategory": "SportsApplication",
+      "description": "Baseball and softball walk-up music app with AI announcer, lineup management, and one-tap stadium intros for every batter.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "url": "https://apps.apple.com/us/app/ondeckdj-walk-up-songs/id6761138691",
+      "image": "https://www.ondeckdj.app/og-image.png",
+      "inLanguage": ["en", "es", "fr"],
+      "publisher": { "@id": "https://www.ondeckdj.app/#organization" }
+    }
+  ]
 }
 </script>
 
@@ -1267,6 +1287,7 @@
     <a href="mailto:support@ondeckdj.app">Contact</a>
   </div>
   <p>© 2026 OnDeckDJ. All rights reserved.</p>
+  <p class="footer-note" style="max-width:640px;margin:12px auto 0;font-size:12px;line-height:1.5">Little League es una marca registrada de Little League Baseball, Incorporated. OnDeckDJ es una app independiente y no está afiliada, patrocinada ni respaldada por Little League Baseball, Incorporated.</p>
 </footer>
 
     <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5953ad8bf6a643a1905cef88697266e4"}'></script><!-- End Cloudflare Web Analytics -->
